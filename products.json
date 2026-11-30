@@ -1,6 +1,325 @@
 {
  "products": [
   {
+   "id": "P-584",
+   "name": "Lona impermeable en rollo para techos",
+   "cat": "hogar",
+   "price": 26,
+   "desc": "Lona impermeable en rollo para proteger el techo de goteras y filtraciones en esta temporada de lluvias. Es 100 % impermeable, resistente a los rayos UV y sirve para todo tipo de techos. Disponible en rojo, gris y azul: elige el color al agregarlo al carrito.",
+   "feats": [
+    "100 % impermeable",
+    "Resistente a los rayos UV",
+    "Para todo tipo de techos",
+    "Rojo, gris o azul, a elegir"
+   ],
+   "imgs": [
+    "img/p/p-584-0.jpg",
+    "img/p/p-584-1.jpg"
+   ],
+   "thumb": "img/p/p-584-s.jpg",
+   "src": "b43c20ba9911",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Rojo",
+      "Gris",
+      "Azul"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-585",
+   "name": "Alfombra de baño afelpada de 40 x 60 cm, blanca",
+   "cat": "hogar",
+   "price": 4,
+   "desc": "Alfombra de baño afelpada y acolchada que absorbe el agua muy rápido al salir de la ducha, ideal para estos días de lluvia. Mide 40 x 60 cm, es suave bajo los pies, fácil de lavar y seca rápido. Disponible solo en color blanco.",
+   "feats": [
+    "Disponible solo en color blanco",
+    "Medida: 40 x 60 cm",
+    "Absorbe el agua rápidamente",
+    "Suave y acolchada",
+    "Fácil de lavar y de secado rápido"
+   ],
+   "imgs": [
+    "img/p/p-585-0.jpg",
+    "img/p/p-585-1.jpg"
+   ],
+   "thumb": "img/p/p-585-s.jpg",
+   "src": "37ace4d325c2",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-586",
+   "name": "Carrete de luces LED navideñas de 100 m",
+   "cat": "navidad",
+   "price": 27,
+   "desc": "Carrete de luces LED de 100 metros para decorar el árbol, interiores, exteriores, vitrinas, patios y eventos. Son de bajo consumo y larga duración, y vienen enrolladas en su carrete para guardarlas sin enredos. Disponible en luz blanca y luz cálida: elige el color al agregarlo al carrito.",
+   "feats": [
+    "Largo: 100 metros",
+    "Luces LED de bajo consumo",
+    "Para interiores y exteriores",
+    "Luz blanca o cálida, a elegir"
+   ],
+   "imgs": [
+    "img/p/p-586-0.jpg",
+    "img/p/p-586-1.jpg"
+   ],
+   "thumb": "img/p/p-586-s.jpg",
+   "src": "2aa9050b6cfe",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Blanca",
+      "Cálida"
+     ],
+     "fotos": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-587",
+   "name": "Luces LED de hadas de 5 m",
+   "cat": "navidad",
+   "price": 3,
+   "desc": "Hilo de luces LED tipo hadas de 5 metros con cajita de pilas, ideal para decorar el árbol, frascos, cuadros, mesas y rincones en Navidad. Permite cambiar la intermitencia de las luces. Disponible en blanco, multicolor y cálido: elige el color al agregarlo al carrito.",
+   "feats": [
+    "Largo: 5 metros",
+    "Hilo delgado y flexible con cajita de pilas",
+    "Cambia la intermitencia",
+    "Blanco, multicolor o cálido, a elegir"
+   ],
+   "imgs": [
+    "img/p/p-587-0.jpg",
+    "img/p/p-587-1.jpg",
+    "img/p/p-587-2.jpg"
+   ],
+   "thumb": "img/p/p-587-s.jpg",
+   "src": "50e73d00d187",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Blanco",
+      "Multicolor",
+      "Cálido"
+     ],
+     "fotos": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-588",
+   "name": "Árbol de cristal con pesebre musical, 31,5 cm",
+   "cat": "navidad",
+   "price": 78,
+   "desc": "Figura navideña translúcida en forma de árbol de cristal con el nacimiento en su interior: la Sagrada Familia, pastores y animalitos en el establo, un ángel en la parte superior y una estrella. Tiene luces LED que crean un efecto mágico y es musical, con varias melodías navideñas. Mide 21 x 21 x 31,5 cm.",
+   "feats": [
+    "Medidas: 21 x 21 x 31,5 cm",
+    "Luces LED",
+    "Musical, con varias melodías navideñas",
+    "Incluye nacimiento con Sagrada Familia, pastores y animalitos"
+   ],
+   "imgs": [
+    "img/p/p-588-0.jpg"
+   ],
+   "thumb": "img/p/p-588-s.jpg",
+   "src": "e2dcd1e57610",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-589",
+   "name": "Pijama navideña de dama, top y short",
+   "cat": "navidad",
+   "price": 9,
+   "desc": "Pijama de dos piezas con estampado navideño de renos y muñecos de nieve: top de tirantes finos y short con detalle de lazo. La tela es suave y fresca. Talla única, de corte moderno. Color según disponibilidad.",
+   "feats": [
+    "Top de tirantes y short con lazo",
+    "Estampado navideño de renos y muñecos de nieve",
+    "Tela suave y fresca",
+    "Talla única",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-589-0.jpg",
+    "img/p/p-589-1.jpg"
+   ],
+   "thumb": "img/p/p-589-s.jpg",
+   "src": "4523a80b4b9a",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-590",
+   "name": "Esfera de cristal con luz LED y base de madera",
+   "cat": "hogar",
+   "price": 9,
+   "desc": "Lámpara decorativa de esfera de cristal con un diseño grabado en su interior, sobre base de madera con luz LED cálida y suave que crea un ambiente acogedor. Funciona con conexión USB. Un lindo regalo para Navidad. Diseño según disponibilidad (mundo, luna o corazón).",
+   "feats": [
+    "Luz cálida LED",
+    "Funciona con cable USB",
+    "Base de madera",
+    "Diseño según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-590-0.jpg",
+    "img/p/p-590-1.jpg",
+    "img/p/p-590-2.jpg"
+   ],
+   "thumb": "img/p/p-590-s.jpg",
+   "src": "c255e973a52d",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-591",
+   "name": "Set de 6 copas de vino de cristal",
+   "cat": "cocina",
+   "price": 11,
+   "desc": "Juego de 6 copas de cristal transparente con diseño clásico, brillantes y resistentes. Perfectas para la cena navideña, celebraciones o para regalar. Ideales para vino, cócteles y más.",
+   "feats": [
+    "Incluye 6 copas",
+    "Cristal transparente",
+    "Ideal para la cena navideña y celebraciones",
+    "Buena opción para regalar"
+   ],
+   "imgs": [
+    "img/p/p-591-0.jpg"
+   ],
+   "thumb": "img/p/p-591-s.jpg",
+   "src": "609cbf59d26f",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-592",
+   "name": "Castillo musical de bloques para armar",
+   "cat": "juguetes",
+   "price": 23,
+   "desc": "Juguete de construcción para armar un castillo de princesa con bloques, sobre una base musical con melodías. Armado mide aproximadamente 22 cm de alto y 12,7 cm de ancho. Viene en caja de 30 x 23 x 6 cm, ideal para regalar en Navidad.",
+   "feats": [
+    "Castillo de princesa para armar",
+    "Base musical",
+    "Armado: 22 cm de alto x 12,7 cm de ancho",
+    "Caja de 30 x 23 x 6 cm"
+   ],
+   "imgs": [
+    "img/p/p-592-0.jpg"
+   ],
+   "thumb": "img/p/p-592-s.jpg",
+   "src": "8bca2c0f8d08",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-593",
+   "name": "Juego cangrejo pescador",
+   "cat": "juguetes",
+   "price": 12,
+   "desc": "Juego de pesca en forma de cangrejo: los peces giran y los niños deben atraparlos antes que los demás. Ayuda a desarrollar la coordinación, la rapidez, la concentración y las habilidades motoras. De colores llamativos, para jugar en familia y una excelente opción para regalar.",
+   "feats": [
+    "Peces que giran para atrapar",
+    "Estimula coordinación y concentración",
+    "Para jugar en familia",
+    "Ideal para niños y niñas"
+   ],
+   "imgs": [
+    "img/p/p-593-0.jpg"
+   ],
+   "thumb": "img/p/p-593-s.jpg",
+   "src": "54a0666393a3",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-594",
+   "name": "Mesa proyectora de dibujo dinosaurio con colores",
+   "cat": "juguetes",
+   "price": 18,
+   "desc": "Mesa de proyección en forma de dinosaurio para que los niños calquen y pinten dibujos, desarrollando su creatividad. Incluye la mesa de proyección, 4 patas, cartón blanco, tabla de limpieza, libro de pegatinas, cuaderno de bocetos, 6 incrustaciones, 12 lápices al agua, 12 lápices de color y 12 lápices.",
+   "feats": [
+    "Proyecta dibujos para calcar",
+    "Incluye 36 lápices y marcadores",
+    "Con libro de pegatinas y cuaderno de bocetos",
+    "Mesa con 4 patas"
+   ],
+   "imgs": [
+    "img/p/p-594-0.jpg"
+   ],
+   "thumb": "img/p/p-594-s.jpg",
+   "src": "71866b660898",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-595",
+   "name": "Tablero didáctico de números, sumas y restas",
+   "cat": "juguetes",
+   "price": 14,
+   "desc": "Tablero educativo multifuncional para aprender los números del 1 al 10, sumas y restas, contando con las manos. Trae laberinto magnético de colores para la concentración y la motricidad fina, reloj didáctico para aprender la hora y tarjetas con retos y ejercicios.",
+   "feats": [
+    "Números del 1 al 10, sumas y restas",
+    "Laberinto magnético de colores",
+    "Reloj didáctico",
+    "Incluye tarjetas con retos"
+   ],
+   "imgs": [
+    "img/p/p-595-0.jpg"
+   ],
+   "thumb": "img/p/p-595-s.jpg",
+   "src": "cbef6adc09f0",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-596",
+   "name": "Paneles acolchados adhesivos para cabecera, 2 piezas",
+   "cat": "hogar",
+   "price": 6,
+   "desc": "Paneles acolchados adhesivos para usar como cabecera decorativa o para recubrir paredes. Son antigolpes, 100 % impermeables y se colocan sin herramientas. Vienen 2 unidades por funda y cada una mide 23 x 48 x 1,2 cm. Disponibles en beige crema, naranja, rosa y gris: elige el color al agregarlo al carrito.",
+   "feats": [
+    "2 paneles de 23 x 48 x 1,2 cm",
+    "Adhesivos, sin herramientas",
+    "Antigolpes e impermeables",
+    "Beige crema, naranja, rosa o gris, a elegir"
+   ],
+   "imgs": [
+    "img/p/p-596-0.jpg"
+   ],
+   "thumb": "img/p/p-596-s.jpg",
+   "src": "30b3d2fd3219",
+   "added": "2026-11-30T03:16:36.285661+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Beige crema",
+      "Naranja",
+      "Rosa",
+      "Gris"
+     ]
+    }
+   ]
+  },
+  {
    "id": "P-571",
    "name": "Papá Noel decorativo de 40 cm",
    "cat": "navidad",
@@ -13897,5 +14216,5 @@
    }
   }
  ],
- "updated": "2026-11-27T03:18:11.356346+00:00"
+ "updated": "2026-11-30T03:16:36.285661+00:00"
 }
