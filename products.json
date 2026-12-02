@@ -1,6 +1,288 @@
 {
  "products": [
   {
+   "id": "P-597",
+   "name": "Rastrera de puerta de espuma",
+   "cat": "hogar",
+   "price": 4,
+   "desc": "Burlete de espuma flexible que se coloca en la parte baja de la puerta para evitar la entrada de polvo, insectos, aire y agua. Se recorta con tijera o estilete para ajustarlo al ancho de la puerta y se instala fácil, sin herramientas. Es lavable con agua y de material resistente. Color gris oscuro.",
+   "feats": [
+    "Evita la entrada de polvo, insectos, aire y agua",
+    "Se recorta al ancho de cualquier puerta",
+    "Instalación fácil, sin herramientas",
+    "Espuma flexible y lavable"
+   ],
+   "imgs": [
+    "img/p/p-597-0.jpg",
+    "img/p/p-597-1.jpg",
+    "img/p/p-597-2.jpg"
+   ],
+   "thumb": "img/p/p-597-s.jpg",
+   "src": "33cf4fb7b98f",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-598",
+   "name": "Foco LED recargable de emergencia de 20 W",
+   "cat": "hogar",
+   "price": 5,
+   "desc": "Foco LED de 20 W con rosca normal que funciona como foco común mientras hay energía y carga su batería. Cuando se va la luz se enciende automáticamente con su batería, ideal para los cortes de luz de la temporada de lluvias. Incluye 2 baterías recargables. Sirve para la casa, el negocio, el trabajo o el camping.",
+   "feats": [
+    "Se enciende solo cuando se va la luz",
+    "Potencia de 20 W",
+    "Incluye 2 baterías recargables",
+    "Rosca normal para cualquier boquilla"
+   ],
+   "imgs": [
+    "img/p/p-598-0.jpg",
+    "img/p/p-598-1.jpg"
+   ],
+   "thumb": "img/p/p-598-s.jpg",
+   "src": "9cf10d03bb37",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-599",
+   "name": "Foco LED recargable de 40 W con gancho",
+   "cat": "hogar",
+   "price": 8,
+   "desc": "Foco LED portátil de 40 W, recargable por USB, con gancho para colgarlo donde lo necesites. Su batería dura de 6 a 8 horas y también puede cargar el celular. Ideal para cortes de luz, emergencias, camping, puestos de venta, talleres y exteriores. Incluye cable USB.",
+   "feats": [
+    "Potencia de 40 W",
+    "Recargable por USB, de 6 a 8 horas de duración",
+    "Gancho para colgar",
+    "También carga el celular"
+   ],
+   "imgs": [
+    "img/p/p-599-0.jpg",
+    "img/p/p-599-1.jpg",
+    "img/p/p-599-2.jpg",
+    "img/p/p-599-3.jpg"
+   ],
+   "thumb": "img/p/p-599-s.jpg",
+   "src": "376c8b62cedc",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-600",
+   "name": "Centro decorativo navideño con Papá Noel",
+   "cat": "navidad",
+   "price": 18,
+   "desc": "Arreglo navideño con acabado nevado y figura de Papá Noel en el centro, con detalles de pino, piñas, frutos rojos y lazo. Tiene un arco blanco nevado y base tipo canasta blanca. Ideal para decorar mesas, vitrinas y recibidores, o para regalar en Navidad.",
+   "feats": [
+    "Figura de Papá Noel con acabado nevado",
+    "Detalles de pino, piñas, frutos rojos y lazo",
+    "Ideal para mesas, vitrinas y recibidores",
+    "Lindo para regalar"
+   ],
+   "imgs": [
+    "img/p/p-600-0.jpg",
+    "img/p/p-600-1.jpg",
+    "img/p/p-600-2.jpg"
+   ],
+   "thumb": "img/p/p-600-s.jpg",
+   "src": "fb5d248fd90c",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-601",
+   "name": "Papá Noel decorativo con osito",
+   "cat": "navidad",
+   "price": 17,
+   "desc": "Adorno navideño de Papá Noel sentado en una base decorada con arbolitos nevados, piñas y detalles navideños, con la frase \"Feliz Navidad\" en la base. Da un toque mágico y acogedor a la mesa, la repisa o junto al árbol. Hay modelos con base blanca con osito y con base a cuadros con farol; modelo según disponibilidad.",
+   "feats": [
+    "Papá Noel con arbolitos nevados y detalles navideños",
+    "Base con la frase \"Feliz Navidad\"",
+    "Para mesas, repisas o junto al árbol",
+    "Modelo según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-601-0.jpg",
+    "img/p/p-601-1.jpg",
+    "img/p/p-601-2.jpg",
+    "img/p/p-601-3.jpg"
+   ],
+   "thumb": "img/p/p-601-s.jpg",
+   "src": "e6eacd586ed9",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-602",
+   "name": "Set de 6 chupetes decorativos navideños estilo candy",
+   "cat": "navidad",
+   "price": 5,
+   "desc": "Paquete de 6 adornos en forma de chupete con espiral brillante, estilo candy, para colgar en el árbol de Navidad, coronas y guirnaldas. Dan un toque dulce, divertido y lleno de brillo a la decoración. Disponible en rojo, dorado, plateado y champán; elige el color al agregarlo al carrito.",
+   "feats": [
+    "6 chupetes decorativos por paquete",
+    "Para árboles, coronas y guirnaldas",
+    "Acabado brillante en espiral",
+    "Rojo, dorado, plateado o champán, a elegir"
+   ],
+   "imgs": [
+    "img/p/p-602-0.jpg",
+    "img/p/p-602-1.jpg",
+    "img/p/p-602-2.jpg",
+    "img/p/p-602-3.jpg"
+   ],
+   "thumb": "img/p/p-602-s.jpg",
+   "src": "da75c9c20170",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Rojo",
+      "Dorado",
+      "Plateado",
+      "Champán"
+     ],
+     "fotos": [
+      1,
+      2,
+      3,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-603",
+   "name": "Lazo navideño de terciopelo de 25 x 30 cm",
+   "cat": "navidad",
+   "price": 6,
+   "desc": "Lazo navideño de terciopelo de 25 x 30 cm para decorar el árbol de Navidad, coronas, guirnaldas, puertas, escaleras y regalos. Le da un toque elegante a la decoración. Disponible en rojo, burdeo y verde (según disponibilidad).",
+   "feats": [
+    "Terciopelo suave y elegante",
+    "Mide 25 x 30 cm",
+    "Para árbol, coronas, puertas y regalos",
+    "Rojo, burdeo o verde, según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-603-0.jpg",
+    "img/p/p-603-1.jpg",
+    "img/p/p-603-2.jpg"
+   ],
+   "thumb": "img/p/p-603-s.jpg",
+   "src": "49e3e34c38aa",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-604",
+   "name": "Mantel navideño para mesa de 6 sillas",
+   "cat": "navidad",
+   "price": 7,
+   "desc": "Mantel con diseños navideños llenos de color, para mesas de 6 sillas. Es suave y de buena calidad, con borde ondulado. Perfecto para la cena de Navidad y las reuniones familiares. Diseño según disponibilidad.",
+   "feats": [
+    "Para mesa de 6 sillas",
+    "Diseños navideños con borde ondulado",
+    "Suave y de buena calidad",
+    "Diseño según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-604-0.jpg",
+    "img/p/p-604-1.jpg"
+   ],
+   "thumb": "img/p/p-604-s.jpg",
+   "src": "428597997f3b",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-605",
+   "name": "Estante organizador de 3 niveles",
+   "cat": "hogar",
+   "price": 15,
+   "desc": "Estante de 3 bandejas con estructura metálica, para usar como legumbrero, frutero u organizador. Sirve en la sala, la cocina, el baño o el dormitorio para ordenar frutas, cosméticos, toallas o utensilios. Color según disponibilidad.",
+   "feats": [
+    "3 niveles de bandejas",
+    "Estructura metálica",
+    "Legumbrero, frutero u organizador",
+    "Para cocina, baño, sala o dormitorio"
+   ],
+   "imgs": [
+    "img/p/p-605-0.jpg",
+    "img/p/p-605-1.jpg",
+    "img/p/p-605-2.jpg"
+   ],
+   "thumb": "img/p/p-605-s.jpg",
+   "src": "dc4b5a1cd25a",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-606",
+   "name": "Kit de aseo para bebé con estuche",
+   "cat": "bebes",
+   "price": 9,
+   "desc": "Kit de cuidado e higiene para bebé en estuche organizador con asa. Incluye cepillo y peine, termómetro digital, cortaúñas, tijeras, lima, aspirador nasal, gotero, pinza y cepillo de dientes de dedo. Ideal para regalar en un baby shower. Color rosado.",
+   "feats": [
+    "Cepillo, peine y termómetro digital",
+    "Cortaúñas, tijeras, lima y aspirador nasal",
+    "Estuche organizador con asa",
+    "Ideal para baby shower"
+   ],
+   "imgs": [
+    "img/p/p-606-0.jpg",
+    "img/p/p-606-1.jpg"
+   ],
+   "thumb": "img/p/p-606-s.jpg",
+   "src": "80ae185bb7b2",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-607",
+   "name": "Corral de juegos para bebé con malla",
+   "cat": "bebes",
+   "price": 33,
+   "desc": "Corral amplio para que los pequeños jueguen seguros, con laterales de malla para verlos en todo momento. Tiene puerta lateral con cierre seguro y estructura desmontable. También sirve para organizar los juguetes y crear un espacio de juego. Color según disponibilidad.",
+   "feats": [
+    "Laterales de malla para mayor visibilidad",
+    "Puerta lateral con cierre",
+    "Estructura desmontable",
+    "Diseño amplio"
+   ],
+   "imgs": [
+    "img/p/p-607-0.jpg",
+    "img/p/p-607-1.jpg",
+    "img/p/p-607-2.jpg",
+    "img/p/p-607-3.jpg"
+   ],
+   "thumb": "img/p/p-607-s.jpg",
+   "src": "f1579efe9464",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-608",
+   "name": "Cortina satinada con argollas de 200 x 180 cm",
+   "cat": "hogar",
+   "price": 21,
+   "desc": "Cortina de tela satinada con brillo sutil y caída suave y elegante. Mide 200 cm de ancho por 180 cm de largo y trae ojales con argollas brillantes, fáciles de instalar en el tubo. Transforma cualquier habitación al instante. Único modelo, color azul.",
+   "feats": [
+    "Mide 200 x 180 cm",
+    "Tela satinada con brillo sutil",
+    "Argollas metálicas, fácil instalación",
+    "Único modelo, color azul"
+   ],
+   "imgs": [
+    "img/p/p-608-0.jpg",
+    "img/p/p-608-1.jpg",
+    "img/p/p-608-2.jpg"
+   ],
+   "thumb": "img/p/p-608-s.jpg",
+   "src": "56c5e212db6a",
+   "added": "2026-12-02T03:16:20.262657+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-584",
    "name": "Lona impermeable en rollo para techos",
    "cat": "hogar",
@@ -14216,5 +14498,5 @@
    }
   }
  ],
- "updated": "2026-11-30T03:16:36.285661+00:00"
+ "updated": "2026-12-02T03:16:20.262657+00:00"
 }
