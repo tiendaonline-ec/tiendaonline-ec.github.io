@@ -1,6 +1,414 @@
 {
  "products": [
   {
+   "id": "P-609",
+   "name": "Toldo mosquitero de tul de 4 puntas",
+   "cat": "hogar",
+   "price": 11,
+   "desc": "Toldo mosquitero de tela tul de 4 puntas que cubre toda la cama y protege de las picaduras de zancudos en esta temporada de lluvias. Se cuelga de las 4 esquinas y deja dormir tranquilo. Viene en 3 tamaños al mismo precio: 1½ plazas, 2 plazas y 2½ plazas; elige el tamaño al agregarlo al carrito. Color según disponibilidad.",
+   "feats": [
+    "Tela tul de 4 puntas",
+    "Cubre toda la cama",
+    "Protege de zancudos y mosquitos",
+    "1½, 2 o 2½ plazas, a elegir",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-609-0.jpg"
+   ],
+   "thumb": "img/p/p-609-s.jpg",
+   "src": "25365349e5a1",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Tamaño",
+     "valores": [
+      "1½ plazas",
+      "2 plazas",
+      "2½ plazas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-610",
+   "name": "Set de baño de 2 piezas ultra absorbente estilo piedras",
+   "cat": "hogar",
+   "price": 10,
+   "desc": "Set de 2 alfombras de baño de material súper absorbente con diseño de piedras en relieve: una para la salida de la ducha y otra para el frente del inodoro. Son suaves y acolchonadas, mantienen el baño seco en los días de lluvia y se lavan fácilmente. En la foto, color gris.",
+   "feats": [
+    "2 piezas: ducha e inodoro",
+    "Material ultra absorbente",
+    "Suave y acolchonado",
+    "Diseño de piedras en relieve",
+    "Fácil de lavar"
+   ],
+   "imgs": [
+    "img/p/p-610-0.jpg"
+   ],
+   "thumb": "img/p/p-610-s.jpg",
+   "src": "f7f8b12cfe55",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-611",
+   "name": "Cajas decorativas navideñas con luces LED, set de 3",
+   "cat": "navidad",
+   "price": 18,
+   "desc": "Set de 3 cajas de regalo decorativas (grande, mediana y pequeña) con luces LED cálidas, ideales para colocar debajo del árbol de Navidad. En el modelo dorado, la grande mide unos 30 x 25 x 25 cm, la mediana 23,5 x 20 x 20 cm y la pequeña 18 x 16 x 16 cm, y cada una trae su cajita de pilas para las luces. Hay 2 modelos: dorado y de rayas con lazo rojo; elige el modelo al agregarlo al carrito.",
+   "feats": [
+    "Set de 3 cajas: grande, mediana y pequeña",
+    "Luces LED cálidas",
+    "Grande de unos 30 cm de alto",
+    "Dorado o rayas con lazo rojo, a elegir",
+    "Ideal para debajo del árbol"
+   ],
+   "imgs": [
+    "img/p/p-611-0.jpg",
+    "img/p/p-611-1.jpg",
+    "img/p/p-611-2.jpg",
+    "img/p/p-611-3.jpg"
+   ],
+   "thumb": "img/p/p-611-s.jpg",
+   "src": "3f0224bbc620",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Modelo",
+     "valores": [
+      "Dorado",
+      "Rayas con lazo rojo"
+     ],
+     "fotos": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-612",
+   "name": "Torre de cajas de regalo navideñas con luces LED",
+   "cat": "navidad",
+   "price": 45,
+   "desc": "Decoración navideña de cajitas de regalo apiladas en torre, con moños decorativos y luces LED que llenan de ambiente la sala, la entrada o el rincón navideño. Hay 2 modelos al mismo precio: con base roja (cajas blanca, dorada y roja con hojas de acebo) y con base dorada (cajas rojas y verde con lazos dorados y moño negro); elige el modelo al agregarlo al carrito.",
+   "feats": [
+    "Cajas apiladas en torre",
+    "Luces LED incluidas",
+    "Moños y lazos decorativos",
+    "Base roja o base dorada, a elegir",
+    "Para sala, entrada o rincón navideño"
+   ],
+   "imgs": [
+    "img/p/p-612-0.jpg",
+    "img/p/p-612-1.jpg"
+   ],
+   "thumb": "img/p/p-612-s.jpg",
+   "src": "af2f5a26611e",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Modelo",
+     "valores": [
+      "Base roja",
+      "Base dorada"
+     ],
+     "fotos": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-613",
+   "name": "Base metálica para árbol de Navidad con luces, 71 x 26 cm",
+   "cat": "navidad",
+   "price": 60,
+   "desc": "Cerco o base metálica para cubrir el pie del árbol de Navidad, en color rojo con copos de nieve y la frase \"Merry Christmas\" en dorado. Incluye luces LED que iluminan el borde y crean un ambiente cálido. Mide aproximadamente 71 x 26 cm.",
+   "feats": [
+    "Metálica, color rojo",
+    "Luces LED incluidas",
+    "Diseño con copos de nieve y \"Merry Christmas\"",
+    "Medidas: 71 x 26 cm aprox."
+   ],
+   "imgs": [
+    "img/p/p-613-0.jpg",
+    "img/p/p-613-1.jpg"
+   ],
+   "thumb": "img/p/p-613-s.jpg",
+   "src": "c8e421639ac4",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-614",
+   "name": "Carrete de luces LED de hadas de 30 m, 900 luces, cálida",
+   "cat": "navidad",
+   "price": 21,
+   "desc": "Carrete de luces LED tipo hadas de 30 metros con 900 luces de color cálido, con cable de cobre flexible y fácil de acomodar. Sirve para decorar interiores, exteriores, vitrinas, patios, el árbol y eventos. Incluye control remoto, es de bajo consumo y larga duración.",
+   "feats": [
+    "30 metros, 900 luces LED",
+    "Luz cálida",
+    "Incluye control remoto",
+    "Cable de cobre flexible",
+    "Para interior y exterior"
+   ],
+   "imgs": [
+    "img/p/p-614-0.jpg"
+   ],
+   "thumb": "img/p/p-614-s.jpg",
+   "src": "b3bdb51ba6ff",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-615",
+   "name": "Luces navideñas LED de 120 luces con caja de control",
+   "cat": "navidad",
+   "price": 4,
+   "desc": "Serie de 120 luces LED navideñas con caja de control de funciones, ideal para decorar el árbol, las ventanas, el nacimiento y las guirnaldas. Hay 2 opciones al mismo precio: luz blanca, elegante y brillante, y luz cálida con música; elige la que quieras al agregarla al carrito.",
+   "feats": [
+    "120 luces LED",
+    "Incluye caja de control de funciones",
+    "Blanca o cálida con música, a elegir",
+    "Para árbol, ventanas y nacimiento"
+   ],
+   "imgs": [
+    "img/p/p-615-0.jpg",
+    "img/p/p-615-1.jpg"
+   ],
+   "thumb": "img/p/p-615-s.jpg",
+   "src": "422f0ea1ca91",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Luz",
+     "valores": [
+      "Blanca",
+      "Cálida con música"
+     ],
+     "fotos": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-616",
+   "name": "Set de 6 minimuñecas bebé con disfraz de animalito",
+   "cat": "juguetes",
+   "price": 13,
+   "desc": "Set de 6 minimuñecas bebé dormiditas, cada una con su disfraz de animalito suave y removible. Vienen en caja exhibidora lista para regalar en Navidad, y por su tamaño se pueden coleccionar o llevar a todos lados. Edad recomendada: desde 3 años. Hay 2 colecciones: Little Darlings y Sleep Baby; elige la colección al agregarla al carrito.",
+   "feats": [
+    "6 minimuñecas por caja",
+    "Disfraz de animalito removible",
+    "Caja exhibidora para regalo",
+    "Little Darlings o Sleep Baby, a elegir",
+    "Desde 3 años"
+   ],
+   "imgs": [
+    "img/p/p-616-0.jpg",
+    "img/p/p-616-1.jpg"
+   ],
+   "thumb": "img/p/p-616-s.jpg",
+   "src": "07e807b77e3c",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Modelo",
+     "valores": [
+      "Little Darlings",
+      "Sleep Baby"
+     ],
+     "fotos": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-617",
+   "name": "Helicóptero volador con sensor de mano y control remoto",
+   "cat": "juguetes",
+   "price": 10,
+   "desc": "Helicóptero de juguete con doble modo: se maneja con el control remoto o sube solo al acercar la mano por debajo, gracias a su sensor. Tiene batería recargable con cable USB e incluye el control remoto. Mide 19,5 x 11,2 cm. Disponible en rojo, celeste y amarillo; elige el color al agregarlo al carrito.",
+   "feats": [
+    "Control remoto y sensor de mano",
+    "Batería recargable por USB",
+    "Incluye control remoto",
+    "Medidas: 19,5 x 11,2 cm",
+    "Rojo, celeste o amarillo, a elegir"
+   ],
+   "imgs": [
+    "img/p/p-617-0.jpg",
+    "img/p/p-617-1.jpg",
+    "img/p/p-617-2.jpg",
+    "img/p/p-617-3.jpg"
+   ],
+   "thumb": "img/p/p-617-s.jpg",
+   "src": "a1e79a31c290",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Rojo",
+      "Celeste",
+      "Amarillo"
+     ],
+     "fotos": [
+      3,
+      1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-618",
+   "name": "Balanza inteligente Bluetooth hasta 180 kg",
+   "cat": "cuidado",
+   "price": 10,
+   "desc": "Balanza corporal digital que mide peso, grasa, músculo, agua, IMC y más, y se conecta por Bluetooth al celular con la app OKOK para llevar el registro. Es recargable por USB tipo C, así que no gasta pilas. Soporta hasta 180 kg, mide 26 x 26 cm y tiene pantalla digital fácil de leer. Color blanco.",
+   "feats": [
+    "Mide peso, grasa, músculo, agua e IMC",
+    "Bluetooth con app en el celular",
+    "Recargable tipo C",
+    "Hasta 180 kg, 26 x 26 cm",
+    "Color blanco"
+   ],
+   "imgs": [
+    "img/p/p-618-0.jpg",
+    "img/p/p-618-1.jpg"
+   ],
+   "thumb": "img/p/p-618-s.jpg",
+   "src": "d40a8d8574de",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-619",
+   "name": "TV Stick 4K con control remoto",
+   "cat": "tecno",
+   "price": 23,
+   "desc": "Dispositivo que transforma cualquier televisor con HDMI en Smart TV, con resolución 4K Ultra HD para ver tus apps, películas, series y música. Incluye control remoto, cable de extensión HDMI, cable USB y receptor infrarrojo, todo lo necesario para instalarlo. Es rápido y fácil de configurar.",
+   "feats": [
+    "Convierte tu TV en Smart TV",
+    "Resolución 4K Ultra HD",
+    "Incluye control remoto",
+    "Con extensión HDMI, cable USB y receptor",
+    "Fácil de instalar"
+   ],
+   "imgs": [
+    "img/p/p-619-0.jpg",
+    "img/p/p-619-1.jpg"
+   ],
+   "thumb": "img/p/p-619-s.jpg",
+   "src": "63238c56699e",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-620",
+   "name": "Masajeador de cuello y hombros en forma de manos",
+   "cat": "cuidado",
+   "price": 21,
+   "desc": "Masajeador eléctrico con forma de manos que se coloca sobre el cuello y los hombros y combina masaje y amasamiento, 2 en 1, para relajar la tensión muscular. También se puede usar en la cintura, el abdomen y las piernas. Es cómodo, práctico y pesa unos 714 g. Color verde.",
+   "feats": [
+    "Masaje y amasamiento 2 en 1",
+    "Para cuello, hombros, cintura y piernas",
+    "Diseño en forma de manos",
+    "Peso: 714 g",
+    "Color verde"
+   ],
+   "imgs": [
+    "img/p/p-620-0.jpg",
+    "img/p/p-620-1.jpg"
+   ],
+   "thumb": "img/p/p-620-s.jpg",
+   "src": "169d264d156a",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-621",
+   "name": "Picadora eléctrica de 2 L y 300 W",
+   "cat": "cocina",
+   "price": 16,
+   "desc": "Picadora eléctrica con vaso transparente de 2 litros y motor de 300 W, con cuchillas de varios niveles para picar carnes, verduras, cebollas y más. Es práctica, fácil de usar y se desarma para lavarla. Mide aproximadamente 24 cm de alto y 22 cm de ancho. Color blanco con café.",
+   "feats": [
+    "Capacidad de 2 litros",
+    "Potencia de 300 W",
+    "Cuchillas de varios niveles",
+    "Medidas: 24 x 22 cm",
+    "Color blanco con café"
+   ],
+   "imgs": [
+    "img/p/p-621-0.jpg",
+    "img/p/p-621-1.jpg",
+    "img/p/p-621-2.jpg"
+   ],
+   "thumb": "img/p/p-621-s.jpg",
+   "src": "fd2019416911",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-622",
+   "name": "Dispensador triple de pared para film, aluminio y papel toalla",
+   "cat": "cocina",
+   "price": 10,
+   "desc": "Dispensador de cocina 3 en 1 que guarda y corta papel film, papel aluminio y papel toalla, con sistema de corte limpio y sin enredos. Tiene repisa superior para especias, se adhiere a la pared o se coloca sobre la encimera y mide unos 38 x 18 x 7 cm. Color blanco.",
+   "feats": [
+    "Film, aluminio y papel toalla en uno",
+    "Corte seguro y limpio",
+    "Repisa superior para especias",
+    "Medidas: 38 x 18 x 7 cm",
+    "Color blanco"
+   ],
+   "imgs": [
+    "img/p/p-622-0.jpg",
+    "img/p/p-622-1.jpg"
+   ],
+   "thumb": "img/p/p-622-s.jpg",
+   "src": "d5320b70fb11",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-623",
+   "name": "Vela decorativa en forma de corazón",
+   "cat": "hogar",
+   "price": 4,
+   "desc": "Vela decorativa en forma de corazón con hermosos detalles florales en relieve, ideal para decorar y para regalar en ocasiones especiales. El precio es por unidad. Diseño y color según disponibilidad.",
+   "feats": [
+    "Forma de corazón con flores en relieve",
+    "Ideal para regalar",
+    "Precio por unidad",
+    "Diseño y color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-623-0.jpg",
+    "img/p/p-623-1.jpg",
+    "img/p/p-623-2.jpg",
+    "img/p/p-623-3.jpg"
+   ],
+   "thumb": "img/p/p-623-s.jpg",
+   "src": "317e35bc1618",
+   "added": "2026-12-04T03:18:22.336268+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-597",
    "name": "Rastrera de puerta de espuma",
    "cat": "hogar",
@@ -14498,5 +14906,5 @@
    }
   }
  ],
- "updated": "2026-12-02T03:16:20.262657+00:00"
+ "updated": "2026-12-04T03:18:22.336268+00:00"
 }
