@@ -1,6 +1,314 @@
 {
  "products": [
   {
+   "id": "P-624",
+   "name": "Cubrebotas impermeables de caña alta, negros",
+   "cat": "otros",
+   "price": 11,
+   "desc": "Cubrebotas impermeables de caña alta que protegen tus zapatos del agua, el barro y las salpicaduras. Son reutilizables, con suela de goma antideslizante, cierre con cremallera y correa ajustable para un calce firme, y detalle reflectivo para que te vean de noche. Ideales para motorizados, ciclistas o para caminar en días de lluvia, y se doblan fácil para llevarlos en el bolso. Tallas L, XL y XXL: elige la talla al agregarlo al carrito.",
+   "feats": [
+    "100 % impermeables y reutilizables",
+    "Suela de goma antideslizante",
+    "Cremallera y correa ajustable",
+    "Detalle reflectivo",
+    "Talla L, XL o XXL, a elegir"
+   ],
+   "imgs": [
+    "img/p/p-624-0.jpg"
+   ],
+   "thumb": "img/p/p-624-s.jpg",
+   "src": "de1ba40f1277",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Talla",
+     "valores": [
+      "L",
+      "XL",
+      "XXL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-625",
+   "name": "Poncho impermeable transparente para niños de 6 a 12 años",
+   "cat": "otros",
+   "price": 7,
+   "desc": "Poncho impermeable grueso y transparente para niños y niñas de 6 a 12 años, con estampado infantil. Es liviano, cómodo y fácil de llevar, perfecto para la escuela, los paseos y los días lluviosos. Diseño según disponibilidad.",
+   "feats": [
+    "Material impermeable grueso",
+    "Para niños de 6 a 12 años",
+    "Liviano y fácil de transportar",
+    "Diseño según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-625-0.jpg"
+   ],
+   "thumb": "img/p/p-625-s.jpg",
+   "src": "9da7f34470b8",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-626",
+   "name": "Base decorativa para árbol de Navidad con luz, 32 x 43 cm",
+   "cat": "navidad",
+   "price": 53,
+   "desc": "Base decorativa para el árbol de Navidad en forma de casita roja con techo nevado, puerta de madera, ventanas iluminadas con luz cálida, muñeco de nieve y regalitos. Es resistente y pesada, y mide 32 x 43 cm. Un diseño original que llena de luz y magia tus espacios.",
+   "feats": [
+    "Medidas: 32 x 43 cm",
+    "Ventanas con luz cálida",
+    "Muñeco de nieve y regalitos",
+    "Resistente y pesada"
+   ],
+   "imgs": [
+    "img/p/p-626-0.jpg"
+   ],
+   "thumb": "img/p/p-626-s.jpg",
+   "src": "60f24c8064bc",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-627",
+   "name": "Pesebre navideño musical y giratorio, 27 x 24 x 21,5 cm",
+   "cat": "navidad",
+   "price": 60,
+   "desc": "Pesebre navideño con la representación del nacimiento del Niño Jesús, con movimiento giratorio, luces y melodías navideñas. Mide 27 x 24 x 21,5 cm. Un detalle lleno de fe para vivir el verdadero significado de la Navidad.",
+   "feats": [
+    "Medidas: 27 x 24 x 21,5 cm",
+    "Movimiento giratorio",
+    "Con luces",
+    "Música navideña"
+   ],
+   "imgs": [
+    "img/p/p-627-0.jpg"
+   ],
+   "thumb": "img/p/p-627-s.jpg",
+   "src": "48315a77c324",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-628",
+   "name": "Pesebre mecánico musical con luz, 13 x 13 x 14,5 cm",
+   "cat": "navidad",
+   "price": 33,
+   "desc": "Pesebre navideño decorativo con iluminación y diseño rústico de castillo, establo de paja y palmeras que recrean Belén, con la Sagrada Familia y una estrella. Es mecánico y musical, y mide 13 x 13 x 14,5 cm. Un detalle de fe y tradición para decorar tu hogar.",
+   "feats": [
+    "Medidas: 13 x 13 x 14,5 cm",
+    "Con luz",
+    "Mecánico y musical",
+    "Diseño rústico de castillo"
+   ],
+   "imgs": [
+    "img/p/p-628-0.jpg"
+   ],
+   "thumb": "img/p/p-628-s.jpg",
+   "src": "218cd636c930",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-629",
+   "name": "Lámpara navideña tren con árbol, musical con luces LED",
+   "cat": "navidad",
+   "price": 57,
+   "desc": "Lámpara navideña en forma de locomotora estilo vintage color bronce con un vagón que lleva un árbol con luces. La cabina está iluminada, tiene una figura navideña y efecto de nieve con brillantina en movimiento, con música navideña integrada. Ideal para decorar o para regalar esta Navidad.",
+   "feats": [
+    "Locomotora vintage color bronce",
+    "Luces LED",
+    "Efecto de nieve con brillantina",
+    "Música navideña"
+   ],
+   "imgs": [
+    "img/p/p-629-0.jpg"
+   ],
+   "thumb": "img/p/p-629-s.jpg",
+   "src": "5cc708c3ae17",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-630",
+   "name": "Villa navideña castillo musical con rueda giratoria, 28,5 x 23 x 32 cm",
+   "cat": "navidad",
+   "price": 75,
+   "desc": "Villa navideña en forma de castillo con Papá Noel y rueda de la fortuna giratoria. Tiene luces LED integradas y música con villancicos. Mide 28,5 x 23 x 32 cm.",
+   "feats": [
+    "Medidas: 28,5 x 23 x 32 cm",
+    "Rueda de la fortuna giratoria",
+    "Luces LED",
+    "Villancicos"
+   ],
+   "imgs": [
+    "img/p/p-630-0.jpg"
+   ],
+   "thumb": "img/p/p-630-s.jpg",
+   "src": "a690211dc981",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-631",
+   "name": "Villa navideña musical con luces y movimiento, 32 x 17,5 x 26 cm",
+   "cat": "navidad",
+   "price": 72,
+   "desc": "Villa navideña iluminada con edificios llenos de detalles, árbol de Navidad y Papá Noel, con luces LED, música y movimiento. Mide 32 x 17,5 x 26 cm y funciona con 3 pilas AA (no incluidas).",
+   "feats": [
+    "Medidas: 32 x 17,5 x 26 cm",
+    "Luces LED, música y movimiento",
+    "Usa 3 pilas AA, no incluidas",
+    "Ideal para la sala o repisa"
+   ],
+   "imgs": [
+    "img/p/p-631-0.jpg"
+   ],
+   "thumb": "img/p/p-631-s.jpg",
+   "src": "0fddcce81057",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-632",
+   "name": "Villa navideña feria musical con 3 movimientos, 33 x 25 x 26 cm",
+   "cat": "navidad",
+   "price": 93,
+   "desc": "Feria navideña con 3 secciones con movimiento: rueda de la fortuna, carrusel giratorio y árbol de Navidad. Tiene luces LED multicolores y melodías navideñas, y mide 33 x 25 x 26 cm.",
+   "feats": [
+    "Medidas: 33 x 25 x 26 cm",
+    "Rueda de la fortuna, carrusel y árbol con movimiento",
+    "Luces LED multicolores",
+    "Melodías navideñas"
+   ],
+   "imgs": [
+    "img/p/p-632-0.jpg"
+   ],
+   "thumb": "img/p/p-632-s.jpg",
+   "src": "fa83824a83b6",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-633",
+   "name": "Villa navideña decorativa musical, 19,5 x 14,5 x 24,5 cm",
+   "cat": "navidad",
+   "price": 41,
+   "desc": "Villa navideña con casitas, renos y un árbol de Navidad giratorio, con luces LED integradas y música con villancicos. Mide 19,5 x 14,5 x 24,5 cm.",
+   "feats": [
+    "Medidas: 19,5 x 14,5 x 24,5 cm",
+    "Árbol giratorio",
+    "Luces LED",
+    "Villancicos"
+   ],
+   "imgs": [
+    "img/p/p-633-0.jpg"
+   ],
+   "thumb": "img/p/p-633-s.jpg",
+   "src": "3d81e4428bb2",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-634",
+   "name": "Árbol navideño musical con tren y movimiento, 24,5 x 24,5 x 40,5 cm",
+   "cat": "navidad",
+   "price": 90,
+   "desc": "Árbol navideño decorativo con una pequeña villa en la base, luces LED multicolor y melodías navideñas. Un tren en miniatura recorre la base y Papá Noel con sus renos se mueven. Hecho en poliresina, mide 24,5 x 24,5 x 40,5 cm.",
+   "feats": [
+    "Medidas: 24,5 x 24,5 x 40,5 cm",
+    "Tren en miniatura que recorre la base",
+    "Luces LED multicolor y música",
+    "Poliresina"
+   ],
+   "imgs": [
+    "img/p/p-634-0.jpg"
+   ],
+   "thumb": "img/p/p-634-s.jpg",
+   "src": "b9e6541b4dfa",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-635",
+   "name": "Set de 12 esferas navideñas de cuerda natural",
+   "cat": "navidad",
+   "price": 18,
+   "desc": "Set de 12 esferas navideñas tejidas en cuerda de algodón y yute, en diseños lisos, en espiral, combinados y con perlitas. Tienen colgador de yute con cuenta de madera y tonos crema y natural que combinan con todo. Vienen en caja kraft, listas para regalar, y son perfectas para árboles estilo nórdico, rústico o minimalista.",
+   "feats": [
+    "12 esferas por caja",
+    "Cuerda de algodón y yute",
+    "Colgador con cuenta de madera",
+    "Tonos crema y natural",
+    "En caja kraft para regalar"
+   ],
+   "imgs": [
+    "img/p/p-635-0.jpg",
+    "img/p/p-635-1.jpg",
+    "img/p/p-635-2.jpg",
+    "img/p/p-635-3.jpg"
+   ],
+   "thumb": "img/p/p-635-s.jpg",
+   "src": "449d324f70b0",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-636",
+   "name": "Camino de mesa navideño de terciopelo, 180 x 30 cm",
+   "cat": "navidad",
+   "price": 19,
+   "desc": "Camino de mesa navideño de terciopelo con cascanueces bordado y copitos de nieve. Tiene textura suave, elegante y resistente, y mide 180 x 30 cm. Disponible en rojo intenso o verde oscuro: elige el color al agregarlo al carrito.",
+   "feats": [
+    "Medidas: 180 x 30 cm",
+    "Terciopelo suave",
+    "Cascanueces bordado",
+    "Rojo o verde oscuro, a elegir"
+   ],
+   "imgs": [
+    "img/p/p-636-0.jpg"
+   ],
+   "thumb": "img/p/p-636-s.jpg",
+   "src": "4f967bab0ee9",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Rojo",
+      "Verde oscuro"
+     ],
+     "fotos": [
+      0,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-637",
+   "name": "Pulpo bailarín musical",
+   "cat": "juguetes",
+   "price": 9,
+   "desc": "Juguete de pulpo que baila al ritmo de la música, con sonidos. Tiene audífonos y lentes, un diseño divertido para regalar. Color según disponibilidad.",
+   "feats": [
+    "Baila con música",
+    "Con sonidos",
+    "Diseño divertido",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-637-0.jpg"
+   ],
+   "thumb": "img/p/p-637-s.jpg",
+   "src": "7aa5e73fd5ed",
+   "added": "2026-12-07T03:16:32.794495+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-609",
    "name": "Toldo mosquitero de tul de 4 puntas",
    "cat": "hogar",
@@ -14906,5 +15214,5 @@
    }
   }
  ],
- "updated": "2026-12-04T03:18:22.336268+00:00"
+ "updated": "2026-12-07T03:16:32.794495+00:00"
 }
