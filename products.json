@@ -1,6 +1,340 @@
 {
  "products": [
   {
+   "id": "P-638",
+   "name": "Taladro inalámbrico y mini amoladora con maletín",
+   "cat": "herramientas",
+   "price": 39,
+   "desc": "Combo de dos herramientas inalámbricas: un taladro atornillador con percutor y una mini amoladora angular para cortar y lijar. Funcionan con baterías recargables de litio. Incluye juego de brocas, puntas de destornillador, discos de corte y lijado, barra flexible y adaptadores, todo en un maletín de transporte.",
+   "feats": [
+    "Taladro atornillador con percutor",
+    "Mini amoladora angular inalámbrica",
+    "Baterías recargables de litio",
+    "Brocas, puntas y discos incluidos",
+    "Maletín de transporte"
+   ],
+   "imgs": [
+    "img/p/p-638-0.jpg",
+    "img/p/p-638-1.jpg"
+   ],
+   "thumb": "img/p/p-638-s.jpg",
+   "src": "ff81641aa725",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-639",
+   "name": "Consola de videojuegos M15 Plus con 2 controles inalámbricos",
+   "cat": "tecno",
+   "price": 24,
+   "desc": "Consola de juegos clásicos que se conecta al televisor por HDMI, con salida 4K y miles de juegos incluidos. Trae 2 controles inalámbricos de 2.4G para jugar en pareja o en familia, además del receptor y los cables. Se instala en minutos y es un buen regalo para esta Navidad.",
+   "feats": [
+    "2 controles inalámbricos 2.4G",
+    "Conexión HDMI con salida 4K",
+    "Miles de juegos clásicos",
+    "Incluye receptor y cables"
+   ],
+   "imgs": [
+    "img/p/p-639-0.jpg",
+    "img/p/p-639-1.jpg",
+    "img/p/p-639-2.jpg",
+    "img/p/p-639-3.jpg"
+   ],
+   "thumb": "img/p/p-639-s.jpg",
+   "src": "1b6c59882e9b",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-640",
+   "name": "Set de 12 vehículos de construcción a escala 1:64",
+   "cat": "juguetes",
+   "price": 14,
+   "desc": "Set de 12 vehículos de construcción distintos a escala 1:64, con diseño realista y colores llamativos: volquetas, excavadoras, grúas, mezcladoras, helicóptero y más. Son resistentes e ideales para niños desde 3 años. Vienen en caja, listos para regalar.",
+   "feats": [
+    "12 vehículos distintos",
+    "Escala 1:64",
+    "Desde 3 años",
+    "Viene en caja de regalo"
+   ],
+   "imgs": [
+    "img/p/p-640-0.jpg",
+    "img/p/p-640-1.jpg",
+    "img/p/p-640-2.jpg"
+   ],
+   "thumb": "img/p/p-640-s.jpg",
+   "src": "e7fb05c5bd5b",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-641",
+   "name": "Set de 9 motos de carrera de juguete",
+   "cat": "juguetes",
+   "price": 12,
+   "desc": "Set de 9 motos de carrera de juguete, cada una con diseño y colores distintos. Están hechas de material resistente con detalles realistas y miden unos 6 cm de largo por 3 cm de alto. Vienen en caja, ideales para regalar a niños desde 3 años.",
+   "feats": [
+    "9 motos con diseños distintos",
+    "Cada moto mide 6 x 3 cm",
+    "Detalles realistas",
+    "Desde 3 años"
+   ],
+   "imgs": [
+    "img/p/p-641-0.jpg",
+    "img/p/p-641-1.jpg",
+    "img/p/p-641-2.jpg"
+   ],
+   "thumb": "img/p/p-641-s.jpg",
+   "src": "6493587d54c9",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-642",
+   "name": "Set de arte de 116 piezas con maletín",
+   "cat": "escolar",
+   "price": 12,
+   "desc": "Set de arte de 116 piezas para que los niños dibujen y pinten: incluye marcadores, crayones, lápices de colores, acuarelas y más. Viene en un maletín portátil y trae un libro para colorear. Color del maletín según disponibilidad.",
+   "feats": [
+    "116 piezas",
+    "Incluye libro para colorear",
+    "Maletín portátil con asa",
+    "Color del maletín según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-642-0.jpg",
+    "img/p/p-642-1.jpg",
+    "img/p/p-642-2.jpg"
+   ],
+   "thumb": "img/p/p-642-s.jpg",
+   "src": "b49bf693f955",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-643",
+   "name": "Ruleta de shots con vasitos numerados",
+   "cat": "otros",
+   "price": 16,
+   "desc": "Juego de ruleta giratoria con bolita para reuniones con amigos. Trae vasitos de vidrio numerados en rojo y negro que se colocan en la base circular. Cada grupo crea sus propias reglas para jugar con su bebida favorita, ideal para las fiestas de fin de año.",
+   "feats": [
+    "Ruleta giratoria con bolita",
+    "Vasitos numerados rojos y negros",
+    "Base circular con espacios para los vasos",
+    "Ideal para fiestas y reuniones"
+   ],
+   "imgs": [
+    "img/p/p-643-0.jpg",
+    "img/p/p-643-1.jpg",
+    "img/p/p-643-2.jpg"
+   ],
+   "thumb": "img/p/p-643-s.jpg",
+   "src": "d1e5752306bb",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-644",
+   "name": "Set de 3 cosmetiqueras translúcidas",
+   "cat": "belleza",
+   "price": 9,
+   "desc": "Set de 3 cosmetiqueras de diferentes tamaños para organizar tus productos de belleza en casa o de viaje. Tienen panel frontal translúcido, cierre de cremallera y asa. Medidas aproximadas: 22 x 13 x 7 cm, 27 x 16 x 10 cm y 31 x 21 x 12 cm. Color según disponibilidad.",
+   "feats": [
+    "3 tamaños: 22, 27 y 31 cm de largo",
+    "Panel translúcido para ver el contenido",
+    "Cierre de cremallera y asa",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-644-0.jpg",
+    "img/p/p-644-1.jpg",
+    "img/p/p-644-2.jpg",
+    "img/p/p-644-3.jpg"
+   ],
+   "thumb": "img/p/p-644-s.jpg",
+   "src": "4988cb5f7ba3",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-645",
+   "name": "Micrófono inalámbrico doble para celular tipo C",
+   "cat": "tecno",
+   "price": 14,
+   "desc": "Sistema de micrófonos inalámbricos con 2 transmisores redondos con clip magnético y un receptor que se conecta directo al puerto tipo C del celular. Tiene reducción de ruido para un audio claro y su batería dura de 5 a 7 horas por carga. Ideal para videos, entrevistas y transmisiones en vivo; el receptor mide 4.5 x 1.5 cm y cada micrófono 2.5 cm.",
+   "feats": [
+    "2 micrófonos con clip magnético",
+    "Receptor tipo C para celular",
+    "Reducción de ruido",
+    "Batería de 5 a 7 horas"
+   ],
+   "imgs": [
+    "img/p/p-645-0.jpg",
+    "img/p/p-645-1.jpg",
+    "img/p/p-645-2.jpg"
+   ],
+   "thumb": "img/p/p-645-s.jpg",
+   "src": "2b47a0dbd32c",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-646",
+   "name": "Antifaz para dormir con audífonos Bluetooth",
+   "cat": "tecno",
+   "price": 5,
+   "desc": "Antifaz suave y transpirable con audífonos Bluetooth integrados y botones de control al frente. Te permite escuchar música mientras descansas, viajas o te relajas, y bloquea la luz para dormir mejor. Color gris.",
+   "feats": [
+    "Audífonos Bluetooth integrados",
+    "Botones de control en el frente",
+    "Material suave y transpirable",
+    "Para dormir, viajar y relajarse"
+   ],
+   "imgs": [
+    "img/p/p-646-0.jpg",
+    "img/p/p-646-1.jpg",
+    "img/p/p-646-2.jpg"
+   ],
+   "thumb": "img/p/p-646-s.jpg",
+   "src": "8ba371319bba",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-647",
+   "name": "Silla hamaca colgante tejida de 82 cm",
+   "cat": "hogar",
+   "price": 21,
+   "desc": "Silla tipo hamaca colgante tejida con flecos, para relajarte en la sala, el dormitorio, el balcón o el patio. Mide aproximadamente 82 x 82 cm y trae sus cuerdas y argolla para colgar. Color según disponibilidad.",
+   "feats": [
+    "Medidas: 82 x 82 cm",
+    "Tejido con flecos decorativos",
+    "Cuerdas y argolla para colgar",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-647-0.jpg",
+    "img/p/p-647-1.jpg",
+    "img/p/p-647-2.jpg",
+    "img/p/p-647-3.jpg"
+   ],
+   "thumb": "img/p/p-647-s.jpg",
+   "src": "3fdf64314d70",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-648",
+   "name": "Dron con cámara, motor brushless y control con soporte para celular",
+   "cat": "tecno",
+   "price": 42,
+   "desc": "Dron con motor brushless (sin escobillas), cámara frontal y protectores de hélices. Tiene detección de obstáculos, despegue y aterrizaje con un botón, vuelo suspendido y giros de 360 grados. El control remoto trae soporte para el celular; incluye batería recargable y repuestos. Ideal para regalar esta Navidad.",
+   "feats": [
+    "Motor brushless y cámara frontal",
+    "Detección de obstáculos",
+    "Despegue y aterrizaje con un botón",
+    "Control con soporte para celular",
+    "Incluye repuestos"
+   ],
+   "imgs": [
+    "img/p/p-648-0.jpg",
+    "img/p/p-648-1.jpg",
+    "img/p/p-648-2.jpg",
+    "img/p/p-648-3.jpg"
+   ],
+   "thumb": "img/p/p-648-s.jpg",
+   "src": "00a0fa3b4cbe",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-649",
+   "name": "Organizador de baño de pared de 5 piezas, negro",
+   "cat": "hogar",
+   "price": 18,
+   "desc": "Set de organizadores de pared para baño de 5 piezas: 2 canastas esquineras, 2 jaboneras y 1 portacepillos. Se pegan a la pared y aprovechan el espacio para ordenar frascos y productos de aseo. Disponible solo en color negro.",
+   "feats": [
+    "Disponible solo en color negro",
+    "2 canastas, 2 jaboneras y 1 portacepillos",
+    "Se pegan a la pared",
+    "Aprovecha las esquinas del baño"
+   ],
+   "imgs": [
+    "img/p/p-649-0.jpg",
+    "img/p/p-649-1.jpg",
+    "img/p/p-649-2.jpg"
+   ],
+   "thumb": "img/p/p-649-s.jpg",
+   "src": "b89562c126aa",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-650",
+   "name": "Carrito organizador de 4 niveles con cajones y ruedas",
+   "cat": "hogar",
+   "price": 21,
+   "desc": "Carrito de almacenamiento de plástico resistente con 4 cajones transparentes y 4 ruedas giratorias para moverlo con facilidad. Sirve para ordenar cosas en el dormitorio, la cocina, el baño o la sala. Mide aproximadamente 66 cm de alto, 32 cm de ancho y 25 cm de fondo.",
+   "feats": [
+    "4 cajones transparentes",
+    "4 ruedas giratorias",
+    "Medidas: 66 x 32 x 25 cm",
+    "Para dormitorio, cocina o baño"
+   ],
+   "imgs": [
+    "img/p/p-650-0.jpg",
+    "img/p/p-650-1.jpg"
+   ],
+   "thumb": "img/p/p-650-s.jpg",
+   "src": "7457f0c714f0",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-651",
+   "name": "Lámpara decorativa 3D con 3 tonos de luz",
+   "cat": "hogar",
+   "price": 7,
+   "desc": "Lámpara decorativa con pantalla de diseño 3D ondulado y base de madera. Da una luz cálida y llamativa, con 3 temperaturas de color: blanco, natural y cálido. Ideal como luz de noche o para decorar el dormitorio, la sala o el escritorio.",
+   "feats": [
+    "3 tonos: blanco, natural y cálido",
+    "Pantalla con diseño 3D",
+    "Base de madera",
+    "Ideal como luz de noche"
+   ],
+   "imgs": [
+    "img/p/p-651-0.jpg",
+    "img/p/p-651-1.jpg",
+    "img/p/p-651-2.jpg",
+    "img/p/p-651-3.jpg"
+   ],
+   "thumb": "img/p/p-651-s.jpg",
+   "src": "d81a46662b7d",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-652",
+   "name": "Termo inteligente de 500 ml con pantalla de temperatura",
+   "cat": "cocina",
+   "price": 5,
+   "desc": "Termo de acero inoxidable de 500 ml con pantalla LED en la tapa que muestra la temperatura de tu bebida al instante. Mantiene las bebidas calientes o frías por horas e incluye filtro de acero inoxidable para infusiones. Color según disponibilidad.",
+   "feats": [
+    "Capacidad de 500 ml",
+    "Pantalla LED de temperatura",
+    "Interior de acero inoxidable",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-652-0.jpg",
+    "img/p/p-652-1.jpg"
+   ],
+   "thumb": "img/p/p-652-s.jpg",
+   "src": "958febed388e",
+   "added": "2026-12-09T03:16:57.466397+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-624",
    "name": "Cubrebotas impermeables de caña alta, negros",
    "cat": "otros",
@@ -15214,5 +15548,5 @@
    }
   }
  ],
- "updated": "2026-12-07T03:16:32.794495+00:00"
+ "updated": "2026-12-09T03:16:57.466397+00:00"
 }
