@@ -1,6 +1,346 @@
 {
  "products": [
   {
+   "id": "P-653",
+   "name": "Camino de mesa navideño de 35 x 180 cm",
+   "cat": "navidad",
+   "price": 4,
+   "desc": "Camino de mesa con diseños navideños para decorar la mesa en las cenas de Navidad. Mide 35 cm de ancho por 180 cm de largo y es de material bonito y resistente. Hay varios diseños (muñecos de nieve, hojas de pino, flor de Pascua y copos), el diseño se entrega según disponibilidad. Ideal para tu hogar o para regalar.",
+   "feats": [
+    "Medidas: 35 x 180 cm",
+    "Diseños navideños llenos de color",
+    "Material resistente",
+    "Diseño según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-653-0.jpg",
+    "img/p/p-653-1.jpg",
+    "img/p/p-653-2.jpg",
+    "img/p/p-653-3.jpg"
+   ],
+   "thumb": "img/p/p-653-s.jpg",
+   "src": "eab73e288150",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-654",
+   "name": "Vaso HO-HO de vidrio con tapa y sorbete",
+   "cat": "cocina",
+   "price": 3,
+   "desc": "Vaso de vidrio con letras HO-HO en relieve, tapa y sorbete. Tiene lindas combinaciones en tonos pastel, ideal para tus bebidas en casa o en la oficina y también como detalle navideño para regalar. Color según disponibilidad.",
+   "feats": [
+    "Incluye tapa y sorbete",
+    "Letras HO-HO en relieve",
+    "Tonos pastel",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-654-0.jpg",
+    "img/p/p-654-1.jpg",
+    "img/p/p-654-2.jpg"
+   ],
+   "thumb": "img/p/p-654-s.jpg",
+   "src": "e5d5452eaf08",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-655",
+   "name": "Tira de luz LED tipo fuegos artificiales con control y app",
+   "cat": "hogar",
+   "price": 18,
+   "desc": "Tira de luz LED en forma de fuego artificial para adornar dormitorios, salas o fiestas. Se maneja con control remoto o con una aplicación en el celular, y sus colores cambian al ritmo de la música. Se conecta por USB.",
+   "feats": [
+    "Forma de fuego artificial",
+    "Control remoto y app en el celular",
+    "Colores que siguen la música",
+    "Conexión USB"
+   ],
+   "imgs": [
+    "img/p/p-655-0.jpg",
+    "img/p/p-655-1.jpg"
+   ],
+   "thumb": "img/p/p-655-s.jpg",
+   "src": "089e4d24b699",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-656",
+   "name": "Maletín de juego 2 en 1 con herramientas o tocador",
+   "cat": "juguetes",
+   "price": 23,
+   "desc": "Maletín de juguete que se abre y se convierte en mesa de juego. El modelo de herramientas (naranja) incluye taladro eléctrico de juguete, destornillador, piezas para armar, tornillos y engranajes; el modelo de belleza (rosado) trae tocador con espejo y accesorios de simulación. El maletín cerrado mide unos 38,4 cm de alto. Estimula la imaginación, la creatividad y la motricidad fina. Elige el modelo al agregarlo al carrito.",
+   "feats": [
+    "Herramientas o belleza, a elegir",
+    "Se transforma en mesa de juego",
+    "Taladro de juguete o tocador con espejo",
+    "Ideal para regalar en Navidad"
+   ],
+   "imgs": [
+    "img/p/p-656-0.jpg",
+    "img/p/p-656-1.jpg"
+   ],
+   "thumb": "img/p/p-656-s.jpg",
+   "src": "59570d997093",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Modelo",
+     "valores": [
+      "Herramientas",
+      "Belleza"
+     ],
+     "fotos": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-657",
+   "name": "Set de 20 carros de carrera de juguete",
+   "cat": "juguetes",
+   "price": 12,
+   "desc": "Set de 20 autitos de carrera, cada uno con diseño y colores distintos. Son de material resistente, cada carrito mide unos 6 cm y vienen en caja, listos para regalar.",
+   "feats": [
+    "20 carritos de unos 6 cm",
+    "Diseños y colores distintos",
+    "Material resistente",
+    "Vienen en caja de regalo"
+   ],
+   "imgs": [
+    "img/p/p-657-0.jpg",
+    "img/p/p-657-1.jpg",
+    "img/p/p-657-2.jpg"
+   ],
+   "thumb": "img/p/p-657-s.jpg",
+   "src": "843fe5f0ab7d",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-658",
+   "name": "Set de 36 carritos de carrera con pista de ciudad",
+   "cat": "juguetes",
+   "price": 14,
+   "desc": "Set de 36 autitos con diseños variados y coloridos, que incluye una pista de ciudad para armar sus propias carreras. Son de material resistente, ideales para los peques. Viene en caja, el regalo soñado para los amantes de la velocidad.",
+   "feats": [
+    "36 carritos de diseños variados",
+    "Incluye pista de ciudad",
+    "Material resistente",
+    "Viene en caja"
+   ],
+   "imgs": [
+    "img/p/p-658-0.jpg",
+    "img/p/p-658-1.jpg",
+    "img/p/p-658-2.jpg"
+   ],
+   "thumb": "img/p/p-658-s.jpg",
+   "src": "f1344fa42b87",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-659",
+   "name": "Mesa de actividades 6 en 1 con 56 piezas",
+   "cat": "juguetes",
+   "price": 18,
+   "desc": "Mesa de actividades infantil con 56 piezas para construir, una figurita sorpresa y banquito. Tiene modos para construir, dibujar, merendar y jugar con agua, y espacio para guardar las piezas. La mesa mide 46,5 x 26,3 cm y 23,8 cm de alto.",
+   "feats": [
+    "56 piezas + 1 figurita sorpresa",
+    "Construir, dibujar, merendar y jugar con agua",
+    "Espacio para guardar las piezas",
+    "Mesa de 46,5 x 26,3 x 23,8 cm"
+   ],
+   "imgs": [
+    "img/p/p-659-0.jpg",
+    "img/p/p-659-1.jpg"
+   ],
+   "thumb": "img/p/p-659-s.jpg",
+   "src": "3aa028d937e0",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-660",
+   "name": "Mesa de bloques con silla y compartimientos",
+   "cat": "juguetes",
+   "price": 32,
+   "desc": "Mesa de construcción con sillita y muchísimos bloques coloridos, con compartimientos laterales para guardar las piezas. La mesa mide 86 cm de largo (93,5 cm con los compartimientos) y 26 cm de alto; la silla mide 35 cm de alto. Ideal para que los peques construyan casas, torres y desarrollen su imaginación.",
+   "feats": [
+    "Incluye mesa, silla y bloques",
+    "Compartimientos laterales para guardar",
+    "Mesa de 86 cm de largo",
+    "Silla de 35 cm de alto"
+   ],
+   "imgs": [
+    "img/p/p-660-0.jpg",
+    "img/p/p-660-1.jpg",
+    "img/p/p-660-2.jpg"
+   ],
+   "thumb": "img/p/p-660-s.jpg",
+   "src": "03c8a22ba52d",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-661",
+   "name": "Pistola eléctrica de burbujas",
+   "cat": "juguetes",
+   "price": 6,
+   "desc": "Pistola que suelta cientos de burbujas de forma automática. Funciona con 4 pilas e incluye solución de burbujas lista para usar. Segura para niños a partir de 3 años. Color según disponibilidad.",
+   "feats": [
+    "Burbujas automáticas",
+    "Funciona con 4 pilas",
+    "Incluye solución de burbujas",
+    "Desde 3 años",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-661-0.jpg"
+   ],
+   "thumb": "img/p/p-661-s.jpg",
+   "src": "7e59d7d67f52",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-662",
+   "name": "Tabla de picar plegable con escurridor",
+   "cat": "cocina",
+   "price": 6,
+   "desc": "Tabla de picar multifuncional que se despliega y se convierte en contenedor y escurridor para lavar frutas y verduras. Es plegable, así ocupa poco espacio al guardarla.",
+   "feats": [
+    "Tabla de picar, contenedor y escurridor",
+    "Plegable",
+    "Ideal para frutas y verduras",
+    "Ocupa poco espacio"
+   ],
+   "imgs": [
+    "img/p/p-662-0.jpg",
+    "img/p/p-662-1.jpg",
+    "img/p/p-662-2.jpg",
+    "img/p/p-662-3.jpg"
+   ],
+   "thumb": "img/p/p-662-s.jpg",
+   "src": "f5c22fd4c5a1",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-663",
+   "name": "Cortador de papas de acero inoxidable",
+   "cat": "cocina",
+   "price": 13,
+   "desc": "Cortador manual de acero inoxidable para picar papas y otros alimentos en porciones parejas en segundos, sin riesgo de cortarte. Trae dos cuchillas intercambiables y es fácil de limpiar. Mide unos 26 cm de largo.",
+   "feats": [
+    "Acero inoxidable",
+    "2 cuchillas intercambiables",
+    "Corta papas y verduras en segundos",
+    "Fácil de limpiar"
+   ],
+   "imgs": [
+    "img/p/p-663-0.jpg",
+    "img/p/p-663-1.jpg",
+    "img/p/p-663-2.jpg"
+   ],
+   "thumb": "img/p/p-663-s.jpg",
+   "src": "764f0fe706ef",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-664",
+   "name": "Set de 5 ollas con tapa de vidrio",
+   "cat": "cocina",
+   "price": 21,
+   "desc": "Juego de 5 ollas de diferentes tamaños con sus tapas de vidrio: 18, 20, 22, 24 y 26 cm. Diseño moderno, resistente y fácil de limpiar. Disponible en naranja, azul, gris y rojo (según disponibilidad).",
+   "feats": [
+    "5 ollas de 18, 20, 22, 24 y 26 cm",
+    "Tapas de vidrio",
+    "Fácil de limpiar",
+    "Naranja, azul, gris o rojo, según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-664-0.jpg",
+    "img/p/p-664-1.jpg",
+    "img/p/p-664-2.jpg"
+   ],
+   "thumb": "img/p/p-664-s.jpg",
+   "src": "5e887d01a1fe",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-665",
+   "name": "Cepillo secador de cabello 5 en 1",
+   "cat": "belleza",
+   "price": 12,
+   "desc": "Secador de cabello con 5 accesorios intercambiables para secar, alisar y rizar. Incluye 1 rizador, 1 peine duro y suave, 1 peine medio redondo y 2 peines de succión (rotación izquierda y derecha).",
+   "feats": [
+    "5 accesorios intercambiables",
+    "Seca, alisa y riza",
+    "Incluye rizador y peines de succión",
+    "Ideal para regalar"
+   ],
+   "imgs": [
+    "img/p/p-665-0.jpg",
+    "img/p/p-665-1.jpg"
+   ],
+   "thumb": "img/p/p-665-s.jpg",
+   "src": "da6e4f5afc08",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-666",
+   "name": "Asiento de seguridad portátil para niños con arnés",
+   "cat": "bebes",
+   "price": 27,
+   "desc": "Asiento de seguridad para el carro con diseño de osito, arnés ajustable y cojín elevador desmontable que crece con el niño. Es suave y acolchado, fácil de poner y quitar. Adecuado para niños de 1 a 6 años.",
+   "feats": [
+    "Para niños de 1 a 6 años",
+    "Arnés ajustable",
+    "Cojín elevador desmontable",
+    "Suave y acolchado"
+   ],
+   "imgs": [
+    "img/p/p-666-0.jpg",
+    "img/p/p-666-1.jpg",
+    "img/p/p-666-2.jpg",
+    "img/p/p-666-3.jpg"
+   ],
+   "thumb": "img/p/p-666-s.jpg",
+   "src": "30e8775c7a93",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-667",
+   "name": "Colchón inflable de 2 plazas, 191 x 137 cm",
+   "cat": "hogar",
+   "price": 30,
+   "desc": "Colchón inflable de 2 plazas con superficie aterciopelada y acolchada para un descanso cómodo. Mide 191 x 137 cm y 22 cm de alto. Es fácil de inflar, desinflar y transportar, ideal para visitas y viajes. Color azul marino.",
+   "feats": [
+    "2 plazas: 191 x 137 x 22 cm",
+    "Superficie aterciopelada",
+    "Fácil de inflar y transportar",
+    "Ideal para visitas y viajes"
+   ],
+   "imgs": [
+    "img/p/p-667-0.jpg",
+    "img/p/p-667-1.jpg"
+   ],
+   "thumb": "img/p/p-667-s.jpg",
+   "src": "3c2aee5f156a",
+   "added": "2026-12-11T03:18:49.955888+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-638",
    "name": "Taladro inalámbrico y mini amoladora con maletín",
    "cat": "herramientas",
@@ -15548,5 +15888,5 @@
    }
   }
  ],
- "updated": "2026-12-09T03:16:57.466397+00:00"
+ "updated": "2026-12-11T03:18:49.955888+00:00"
 }
