@@ -1,6 +1,309 @@
 {
  "products": [
   {
+   "id": "P-668",
+   "name": "Cocina de juguete con luces, sonido y 42 accesorios",
+   "cat": "juguetes",
+   "price": 36,
+   "desc": "Cocinita de juguete multifuncional para que los niños jueguen a ser chefs. Trae luces, efectos de sonido y dispensador de agua para jugar de forma más real. Incluye 42 accesorios y mide 63 x 47 x 23 cm. Un buen regalo para esta Navidad.",
+   "feats": [
+    "42 accesorios incluidos",
+    "Luces y efectos de sonido",
+    "Dispensador de agua",
+    "Medidas: 63 x 47 x 23 cm"
+   ],
+   "imgs": [
+    "img/p/p-668-0.jpg"
+   ],
+   "thumb": "img/p/p-668-s.jpg",
+   "src": "b3f3a9169b23",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-669",
+   "name": "Camión volquete militar con jeep lanzamisiles",
+   "cat": "juguetes",
+   "price": 16,
+   "desc": "Juguete 2 en 1: camión volquete grande con un jeep lanzamisiles que va en el balde. Tiene llantas grandes todoterreno y es resistente para jugar duro. Ideal para regalar en Navidad.",
+   "feats": [
+    "2 vehículos en 1",
+    "Camión volquete grande",
+    "Incluye jeep con lanzamisiles",
+    "Llantas grandes todoterreno"
+   ],
+   "imgs": [
+    "img/p/p-669-0.jpg"
+   ],
+   "thumb": "img/p/p-669-s.jpg",
+   "src": "fdb78a2f2874",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-670",
+   "name": "Camión con jaula y 3 dinosaurios",
+   "cat": "juguetes",
+   "price": 16,
+   "desc": "Camión de juguete grande con jaula para atrapar y transportar dinosaurios. Incluye 3 dinosaurios y tiene llantas grandes todoterreno. Resistente para jugar duro, ideal para regalar en Navidad.",
+   "feats": [
+    "Camión grande con jaula",
+    "Incluye 3 dinosaurios",
+    "Llantas grandes todoterreno",
+    "Resistente para jugar"
+   ],
+   "imgs": [
+    "img/p/p-670-0.jpg"
+   ],
+   "thumb": "img/p/p-670-s.jpg",
+   "src": "47ac44b3ac81",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-671",
+   "name": "Máscara facial LED de 7 colores",
+   "cat": "cuidado",
+   "price": 18,
+   "desc": "Máscara facial con tecnología de fototerapia LED para complementar tu rutina de cuidado de la piel en casa. Tiene 7 colores de luz (rojo, verde, morado, azul, amarillo, cian y blanco), control táctil y carga por USB. Es ligera, cubre todo el rostro y trae correa ajustable. Color blanco.",
+   "feats": [
+    "7 colores de luz LED",
+    "Control táctil",
+    "Carga USB",
+    "Correa ajustable",
+    "Ligera y cómoda"
+   ],
+   "imgs": [
+    "img/p/p-671-0.jpg",
+    "img/p/p-671-1.jpg",
+    "img/p/p-671-2.jpg",
+    "img/p/p-671-3.jpg"
+   ],
+   "thumb": "img/p/p-671-s.jpg",
+   "src": "fef9634d8318",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-672",
+   "name": "Máquina eléctrica para hacer empanadas",
+   "cat": "cocina",
+   "price": 10,
+   "desc": "Máquina eléctrica y automática que cierra las empanadas con solo presionar un botón. Pones la masa, el relleno y la máquina las sella en segundos, con un borde parejo que no se abre al cocinar. Es desmontable y fácil de limpiar; trae cepillo y espátula. Color blanco.",
+   "feats": [
+    "Eléctrica y automática",
+    "Sella en segundos con un botón",
+    "Desmontable y fácil de limpiar",
+    "Incluye cepillo y espátula"
+   ],
+   "imgs": [
+    "img/p/p-672-0.jpg",
+    "img/p/p-672-1.jpg"
+   ],
+   "thumb": "img/p/p-672-s.jpg",
+   "src": "5f8489f4fedc",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-673",
+   "name": "Dispensador de cereal con dosificador",
+   "cat": "cocina",
+   "price": 11,
+   "desc": "Dispensador de cereal con depósito transparente y tapa, que mantiene el cereal protegido de la humedad. Con la perilla sirves la porción justa sin derrames. También sirve para granola, frutos secos y otros granos. Color según disponibilidad.",
+   "feats": [
+    "Depósito transparente con tapa",
+    "Evita que el cereal se humedezca",
+    "Sirve la porción sin derrames",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-673-0.jpg",
+    "img/p/p-673-1.jpg",
+    "img/p/p-673-2.jpg"
+   ],
+   "thumb": "img/p/p-673-s.jpg",
+   "src": "9c55ceb38d94",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-674",
+   "name": "Micrófono USB de condensador con luces RGB",
+   "cat": "tecno",
+   "price": 21,
+   "desc": "Micrófono USB de condensador con luces RGB, ideal para gaming, streaming, clases o podcasts. Tiene perilla de volumen, filtro antipop, soporte ajustable y base antideslizante. Incluye cable USB y conexión tipo C, compatible con PC y laptop. Color negro.",
+   "feats": [
+    "Luces RGB",
+    "Perilla de volumen integrada",
+    "Filtro antipop y soporte ajustable",
+    "Conexión USB y tipo C",
+    "Base antideslizante"
+   ],
+   "imgs": [
+    "img/p/p-674-0.jpg",
+    "img/p/p-674-1.jpg",
+    "img/p/p-674-2.jpg"
+   ],
+   "thumb": "img/p/p-674-s.jpg",
+   "src": "9e918f9c1847",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-675",
+   "name": "Sillón inflable de 85 x 85 cm",
+   "cat": "hogar",
+   "price": 16,
+   "desc": "Sillón inflable con textura suave al tacto, respaldo acolchado y asiento cómodo. Mide 85 cm de alto y 85 cm de ancho. Ideal para la sala, el dormitorio o un rincón de lectura. Disponible en morado, turquesa y gris (según disponibilidad).",
+   "feats": [
+    "Medidas: 85 x 85 cm",
+    "Textura suave al tacto",
+    "Respaldo acolchado",
+    "Morado, turquesa o gris, según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-675-0.jpg",
+    "img/p/p-675-1.jpg",
+    "img/p/p-675-2.jpg"
+   ],
+   "thumb": "img/p/p-675-s.jpg",
+   "src": "d9f0851baaf0",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-676",
+   "name": "Masajeador capilar eléctrico recargable",
+   "cat": "cuidado",
+   "price": 12,
+   "desc": "Masajeador eléctrico para el cuero cabelludo con cabezales de silicona que giran. Es inalámbrico, recargable por USB y trae base portátil; también sirve para cuello y hombros. Mide 14,5 cm de alto y 10,5 cm de ancho. Color blanco.",
+   "feats": [
+    "Cabezales de silicona giratorios",
+    "Inalámbrico y recargable por USB",
+    "Cabezal desmontable",
+    "Medidas: 14,5 x 10,5 cm"
+   ],
+   "imgs": [
+    "img/p/p-676-0.jpg",
+    "img/p/p-676-1.jpg"
+   ],
+   "thumb": "img/p/p-676-s.jpg",
+   "src": "81e3ef15954b",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-677",
+   "name": "Dispensador giratorio de granos con 6 compartimentos",
+   "cat": "cocina",
+   "price": 18,
+   "desc": "Dispensador de granos que gira 360° y tiene 6 compartimentos para arroz, menestras, cereales y más. Es hermético, así los alimentos se mantienen frescos y sin humedad ni bichitos. Se dosifica con solo girar y presionar. Color crema con depósito transparente.",
+   "feats": [
+    "6 compartimentos",
+    "Gira 360°",
+    "Hermético",
+    "Dosifica al girar y presionar"
+   ],
+   "imgs": [
+    "img/p/p-677-0.jpg",
+    "img/p/p-677-1.jpg",
+    "img/p/p-677-2.jpg",
+    "img/p/p-677-3.jpg"
+   ],
+   "thumb": "img/p/p-677-s.jpg",
+   "src": "e423d50bd682",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-678",
+   "name": "Colgador de puerta con repisa y 5 ganchos",
+   "cat": "hogar",
+   "price": 14,
+   "desc": "Colgador metálico que se cuelga directo en la puerta, sin hacer agujeros. Tiene una repisa superior para bolsos, paraguas y accesorios y 5 ganchos para abrigos, sombreros y llaves. Mide 43 cm de ancho y 28 cm de alto, con repisa de 10 cm de fondo. Color gris.",
+   "feats": [
+    "Sin hacer agujeros",
+    "Repisa superior y 5 ganchos",
+    "Metal resistente",
+    "Medidas: 43 x 28 cm"
+   ],
+   "imgs": [
+    "img/p/p-678-0.jpg",
+    "img/p/p-678-1.jpg"
+   ],
+   "thumb": "img/p/p-678-s.jpg",
+   "src": "6265f48dfbfc",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-679",
+   "name": "Carrito plegable de 50 litros con ruedas grandes",
+   "cat": "hogar",
+   "price": 35,
+   "desc": "Carrito plegable de tela de nylon con capacidad de 50 litros, para compras, camping, paseos y mudanzas. Tiene mango telescópico ajustable y ruedas grandes de 13 cm para cualquier terreno. Mide 56,3 x 35,3 cm y 42,6 cm de alto (84 cm con el mango); se dobla en segundos para guardarlo. Color negro, no trae bolsillos.",
+   "feats": [
+    "Capacidad de 50 litros",
+    "Ruedas de 13 cm",
+    "Mango telescópico",
+    "Plegable y compacto",
+    "No trae bolsillos"
+   ],
+   "imgs": [
+    "img/p/p-679-0.jpg",
+    "img/p/p-679-1.jpg",
+    "img/p/p-679-2.jpg"
+   ],
+   "thumb": "img/p/p-679-s.jpg",
+   "src": "7aee287032a2",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-680",
+   "name": "Repisa flotante diamante de 76 x 38 cm",
+   "cat": "hogar",
+   "price": 24,
+   "desc": "Repisa flotante con marco metálico en forma de rombo y dos tablas horizontales, de estilo moderno e industrial. Mide 76 cm de ancho, 38 cm de alto y 14 cm de fondo, con 19,5 cm entre tablas. Soporta hasta 10 kg bien instalada; ideal para fotos, plantas, libros o adornos. Color negro.",
+   "feats": [
+    "Marco metálico en forma de rombo",
+    "Medidas: 76 x 38 x 14 cm",
+    "Soporta hasta 10 kg",
+    "Dos tablas"
+   ],
+   "imgs": [
+    "img/p/p-680-0.jpg",
+    "img/p/p-680-1.jpg",
+    "img/p/p-680-2.jpg"
+   ],
+   "thumb": "img/p/p-680-s.jpg",
+   "src": "7328e3295000",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-681",
+   "name": "Gabinete de pared para cosméticos con puerta",
+   "cat": "hogar",
+   "price": 15,
+   "desc": "Organizador de pared de plástico resistente para cosméticos, joyas y artículos de maquillaje. Tiene puerta transparente que los protege del polvo, repisas internas y un cajón abajo. Se monta en la pared del baño o del dormitorio. Color turquesa.",
+   "feats": [
+    "Se monta en la pared",
+    "Puerta transparente",
+    "Repisas y cajón",
+    "Plástico resistente"
+   ],
+   "imgs": [
+    "img/p/p-681-0.jpg",
+    "img/p/p-681-1.jpg"
+   ],
+   "thumb": "img/p/p-681-s.jpg",
+   "src": "8bfef64ea82e",
+   "added": "2026-12-14T03:16:33.272602+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-653",
    "name": "Camino de mesa navideño de 35 x 180 cm",
    "cat": "navidad",
@@ -15888,5 +16191,5 @@
    }
   }
  ],
- "updated": "2026-12-11T03:18:49.955888+00:00"
+ "updated": "2026-12-14T03:16:33.272602+00:00"
 }
