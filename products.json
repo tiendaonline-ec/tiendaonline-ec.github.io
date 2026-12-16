@@ -1,6 +1,397 @@
 {
  "products": [
   {
+   "id": "P-682",
+   "name": "Plato base navideño decorativo de 33 cm",
+   "cat": "navidad",
+   "price": 5,
+   "desc": "Plato base decorativo para vestir la mesa en la cena de Navidad y en ocasiones especiales: se coloca debajo de la vajilla. Es de plástico resistente con textura decorativa y acabado brillante, fácil de limpiar. Mide 33 x 33 cm. El precio es por unidad; elige el diseño al agregarlo al carrito.",
+   "feats": [
+    "Medidas: 33 x 33 cm",
+    "Plástico resistente con acabado brillante",
+    "6 diseños en dorado, plateado o blanco, a elegir",
+    "Precio por unidad"
+   ],
+   "imgs": [
+    "img/p/p-682-0.jpg",
+    "img/p/p-682-1.jpg",
+    "img/p/p-682-2.jpg",
+    "img/p/p-682-3.jpg",
+    "img/p/p-682-4.jpg",
+    "img/p/p-682-5.jpg"
+   ],
+   "thumb": "img/p/p-682-s.jpg",
+   "src": "56bc25eab293",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Diseño",
+     "valores": [
+      "Dorado ondulado",
+      "Plateado con borde perlado",
+      "Plateado texturizado",
+      "Blanco con dorado",
+      "Dorado clásico",
+      "Plateado liso"
+     ],
+     "fotos": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-683",
+   "name": "Forro navideño para espaldar de silla, muñeco de nieve",
+   "cat": "navidad",
+   "price": 12,
+   "desc": "Forro navideño para el espaldar de la silla, ideal para decorar el comedor en la cena de Navidad. Es de color crema con detalles dorados en alto relieve: muñeco de nieve con patitas colgantes, arbolitos y copos de nieve. El precio es por unidad.",
+   "feats": [
+    "Detalles en alto relieve",
+    "Color crema con dorado",
+    "Diseño de muñeco de nieve con arbolitos",
+    "Precio por unidad"
+   ],
+   "imgs": [
+    "img/p/p-683-0.jpg"
+   ],
+   "thumb": "img/p/p-683-s.jpg",
+   "src": "a916877b6873",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-684",
+   "name": "Muñeca de rizos dorados con vestido fucsia",
+   "cat": "juguetes",
+   "price": 27,
+   "desc": "Muñeca de rizos dorados y ojos azules, lista para regalar. Lleva vestido fucsia con lunares y bordes de encaje, gorrito a juego con lazo y botitas rosadas. Viene en su caja. El modelo del vestido puede variar según disponibilidad.",
+   "feats": [
+    "Rizos dorados y ojos azules",
+    "Vestido, gorrito y botitas incluidos",
+    "Viene en caja, lista para regalar",
+    "Modelo del vestido según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-684-0.jpg"
+   ],
+   "thumb": "img/p/p-684-s.jpg",
+   "src": "b4eff5593876",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-685",
+   "name": "Set de muñeca con vestidos, osito y accesorios",
+   "cat": "juguetes",
+   "price": 10,
+   "desc": "Set de juego con una muñeca articulada a la moda y vestidos intercambiables para crear muchos estilos. Incluye un osito de compañía, accesorios de peinado (peinilla, espejo y más) y una carterita. Los colores de los vestidos van según disponibilidad. Recomendado desde los 3 años.",
+   "feats": [
+    "Muñeca articulada",
+    "Vestidos de cambio",
+    "Incluye osito, carterita y accesorios de peinado",
+    "Desde los 3 años"
+   ],
+   "imgs": [
+    "img/p/p-685-0.jpg"
+   ],
+   "thumb": "img/p/p-685-s.jpg",
+   "src": "537c7e49acb1",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-686",
+   "name": "Camión volquete de policía con camión cisterna, 2 en 1",
+   "cat": "juguetes",
+   "price": 16,
+   "desc": "Juguete 2 en 1: un camión volquete grande de policía que lleva en su balde un camión cisterna más pequeño. Tiene llantas grandes todoterreno y estructura resistente para jugar duro. Color azul con blanco.",
+   "feats": [
+    "2 vehículos en 1: volquete y cisterna",
+    "Llantas grandes todoterreno",
+    "Estructura resistente",
+    "Color azul con blanco"
+   ],
+   "imgs": [
+    "img/p/p-686-0.jpg"
+   ],
+   "thumb": "img/p/p-686-s.jpg",
+   "src": "f9023b05fcaf",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-687",
+   "name": "Pistola de soldar con alimentación automática de estaño",
+   "cat": "herramientas",
+   "price": 18,
+   "desc": "Pistola de soldar eléctrica para reparaciones, electrónica y proyectos caseros. Calienta rápido y alimenta el estaño de forma automática, con mango ergonómico para trabajar con comodidad. El kit incluye estaño, bomba desoldadora y pinzas. Disponible en verde, negro y rojo; elige el color al agregarlo al carrito.",
+   "feats": [
+    "Calentamiento rápido",
+    "Alimentación automática de estaño",
+    "Incluye estaño, bomba desoldadora y pinzas",
+    "Verde, negro o rojo, a elegir"
+   ],
+   "imgs": [
+    "img/p/p-687-0.jpg",
+    "img/p/p-687-1.jpg",
+    "img/p/p-687-2.jpg"
+   ],
+   "thumb": "img/p/p-687-s.jpg",
+   "src": "b3fbb2d7af8d",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Verde",
+      "Negro",
+      "Rojo"
+     ],
+     "fotos": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-688",
+   "name": "Juego de dados y puntas de 94 piezas con maletín",
+   "cat": "herramientas",
+   "price": 32,
+   "desc": "Juego de herramientas de 94 piezas para trabajos automotrices y de mecánica. Trae dados, puntas, llaves tipo rache y extensiones de acero al cromo vanadio, con encastres de 1/4 y 1/2. Todo viene ordenado en un maletín plástico azul.",
+   "feats": [
+    "94 piezas",
+    "Acero al cromo vanadio",
+    "Encastres de 1/4 y 1/2",
+    "Maletín organizador azul"
+   ],
+   "imgs": [
+    "img/p/p-688-0.jpg",
+    "img/p/p-688-1.jpg",
+    "img/p/p-688-2.jpg"
+   ],
+   "thumb": "img/p/p-688-s.jpg",
+   "src": "88bb1f746112",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-689",
+   "name": "Gorra bordada Dios Familia",
+   "cat": "moda",
+   "price": 7,
+   "desc": "Gorra unisex con las palabras Dios y Familia bordadas al frente en forma de cruz. Es cómoda y ajustable, ideal para el uso diario o para regalar. Color según disponibilidad.",
+   "feats": [
+    "Unisex y ajustable",
+    "Bordado Dios Familia al frente",
+    "Para uso diario",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-689-0.jpg",
+    "img/p/p-689-1.jpg",
+    "img/p/p-689-2.jpg"
+   ],
+   "thumb": "img/p/p-689-s.jpg",
+   "src": "7658b1daea01",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-690",
+   "name": "Cortina de baño de 180 x 180 cm con 12 ganchos",
+   "cat": "hogar",
+   "price": 6,
+   "desc": "Cortina de baño resistente al agua que mantiene el baño seco y ordenado, y le da un toque moderno. Mide 180 x 180 cm e incluye 12 ganchos para instalarla. Disponible en tres diseños; elige el diseño al agregarla al carrito.",
+   "feats": [
+    "Medidas: 180 x 180 cm",
+    "Incluye 12 ganchos",
+    "Resistente al agua",
+    "3 diseños a elegir"
+   ],
+   "imgs": [
+    "img/p/p-690-0.jpg",
+    "img/p/p-690-1.jpg",
+    "img/p/p-690-2.jpg"
+   ],
+   "thumb": "img/p/p-690-s.jpg",
+   "src": "abd3779ee0d7",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Diseño",
+     "valores": [
+      "Cuadros naranja",
+      "Mosaico turquesa",
+      "Flores café"
+     ],
+     "fotos": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-691",
+   "name": "Portarretrato rústico para foto de 10 x 15 cm",
+   "cat": "hogar",
+   "price": 3,
+   "desc": "Portarretrato de estilo rústico con doble marco de acabado desgastado en tonos suaves. Es para fotos de 10 x 15 cm y mide 15 x 20 cm por fuera. Queda bien en la sala, el dormitorio o la oficina, y es un lindo detalle para regalar. Color según disponibilidad.",
+   "feats": [
+    "Para foto de 10 x 15 cm",
+    "Medida exterior: 15 x 20 cm",
+    "Doble marco con acabado desgastado",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-691-0.jpg",
+    "img/p/p-691-1.jpg",
+    "img/p/p-691-2.jpg"
+   ],
+   "thumb": "img/p/p-691-s.jpg",
+   "src": "b5e34c48b5aa",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-692",
+   "name": "Espejo de mesa con base de madera giratorio",
+   "cat": "belleza",
+   "price": 7,
+   "desc": "Espejo de mesa con marco y base de madera natural, ideal para el tocador o para regalar. Se gira para ajustar el ángulo a tu gusto. Disponible en modelo corazón con corona, cuadrado o circular; elige el modelo al agregarlo al carrito.",
+   "feats": [
+    "Marco y base de madera natural",
+    "Ángulo ajustable",
+    "3 modelos a elegir",
+    "Para tocador o escritorio"
+   ],
+   "imgs": [
+    "img/p/p-692-0.jpg",
+    "img/p/p-692-1.jpg",
+    "img/p/p-692-2.jpg",
+    "img/p/p-692-3.jpg"
+   ],
+   "thumb": "img/p/p-692-s.jpg",
+   "src": "826c5ad5dd9e",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Modelo",
+     "valores": [
+      "Corazón con corona",
+      "Cuadrado",
+      "Circular"
+     ],
+     "fotos": [
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-693",
+   "name": "Batidora RAF con pedestal y tazón de 2 litros",
+   "cat": "cocina",
+   "price": 24,
+   "desc": "Batidora eléctrica RAF con pedestal, para preparar masas, cremas y mezclas con las manos libres. Tiene 250 W de potencia, 7 velocidades y un tazón de acero inoxidable de 2 litros. Incluye dos tipos de batidores. Color según disponibilidad.",
+   "feats": [
+    "Potencia: 250 W",
+    "7 velocidades",
+    "Tazón de acero inoxidable de 2 litros",
+    "Incluye dos tipos de batidores",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-693-0.jpg",
+    "img/p/p-693-1.jpg"
+   ],
+   "thumb": "img/p/p-693-s.jpg",
+   "src": "05d086109b53",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-694",
+   "name": "Base giratoria para decorar tortas, 28 cm",
+   "cat": "cocina",
+   "price": 10,
+   "desc": "Base giratoria para decorar, moldear y exhibir tortas y pasteles. Gira 360° para que puedas aplicar la crema de manera pareja. El plato mide 28 cm de diámetro y tiene superficie antideslizante. Color blanco.",
+   "feats": [
+    "Diámetro: 28 cm",
+    "Gira 360°",
+    "Superficie antideslizante",
+    "Color blanco"
+   ],
+   "imgs": [
+    "img/p/p-694-0.jpg",
+    "img/p/p-694-1.jpg",
+    "img/p/p-694-2.jpg"
+   ],
+   "thumb": "img/p/p-694-s.jpg",
+   "src": "1e5780fd3347",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-695",
+   "name": "Escurridor doble en forma de hoja",
+   "cat": "cocina",
+   "price": 5,
+   "desc": "Escurridor de cocina de doble recipiente: el colador calado va dentro del tazón para lavar y escurrir en un solo paso. Sirve para frutas, verduras, arroz y pasta. Tiene diseño en forma de hoja y es fácil de limpiar. Color según disponibilidad.",
+   "feats": [
+    "2 recipientes: colador y tazón",
+    "Para frutas, verduras, arroz y pasta",
+    "Fácil de limpiar",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-695-0.jpg",
+    "img/p/p-695-1.jpg",
+    "img/p/p-695-2.jpg"
+   ],
+   "thumb": "img/p/p-695-s.jpg",
+   "src": "d87c3556642a",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-696",
+   "name": "Vaso batidor portátil con mezclador",
+   "cat": "cocina",
+   "price": 8,
+   "desc": "Vaso batidor portátil para mezclar proteína, colágeno, café, chocolate o jugos en cualquier lugar. Usa un sistema batidor sin cuchillas, así que es fácil de usar y de limpiar. Tiene tapa y ventana transparente para ver la mezcla. Práctico para el gimnasio, la oficina o los viajes.",
+   "feats": [
+    "Sistema batidor sin cuchillas",
+    "Portátil y con tapa",
+    "Ventana transparente",
+    "Fácil de limpiar"
+   ],
+   "imgs": [
+    "img/p/p-696-0.jpg",
+    "img/p/p-696-1.jpg"
+   ],
+   "thumb": "img/p/p-696-s.jpg",
+   "src": "d51d961e89b7",
+   "added": "2026-12-16T03:22:36.307521+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-668",
    "name": "Cocina de juguete con luces, sonido y 42 accesorios",
    "cat": "juguetes",
@@ -16191,5 +16582,5 @@
    }
   }
  ],
- "updated": "2026-12-14T03:16:33.272602+00:00"
+ "updated": "2026-12-16T03:22:36.307521+00:00"
 }
