@@ -1,6 +1,295 @@
 {
  "products": [
   {
+   "id": "P-697",
+   "name": "Forro impermeable para moto, talla XL",
+   "cat": "herramientas",
+   "price": 5,
+   "desc": "Cobertor de poliéster para proteger la moto de la lluvia, el polvo y el sol. Es talla XL y sirve para motos pequeñas y grandes. Es flexible, liviano para llevar y resistente al desgarro. Color gris.",
+   "feats": [
+    "Talla XL, sirve para todo tipo de moto",
+    "Resistente al agua, al polvo y a los rayos UV",
+    "Poliéster resistente al desgarro",
+    "Liviano y flexible para guardar"
+   ],
+   "imgs": [
+    "img/p/p-697-0.jpg"
+   ],
+   "thumb": "img/p/p-697-s.jpg",
+   "src": "dee2138106d4",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-698",
+   "name": "Forro impermeable para carro",
+   "cat": "herramientas",
+   "price": 14,
+   "desc": "Cobertor para proteger el carro del sol, la lluvia y el polvo, ideal para la temporada de lluvias. Hay para carros pequeños y grandes. Color plateado.",
+   "feats": [
+    "A prueba de sol, agua y polvo",
+    "Para carros pequeños y grandes",
+    "Ideal para la temporada de lluvias",
+    "Color plateado"
+   ],
+   "imgs": [
+    "img/p/p-698-0.jpg"
+   ],
+   "thumb": "img/p/p-698-s.jpg",
+   "src": "416ce014317b",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-699",
+   "name": "Spray sellador impermeabilizante de poliuretano para techos",
+   "cat": "herramientas",
+   "price": 13,
+   "desc": "Spray sellador de poliuretano flexible que ayuda a proteger contra el agua y la humedad. Sirve para tapar grietas y filtraciones en techos de concreto, metal y láminas. Su fórmula flexible se adapta a los movimientos del techo y resiste el sol, la lluvia y el desgaste. Se agita, se limpia y seca la superficie y se aplica en capas delgadas a 15 a 30 cm de distancia.",
+   "feats": [
+    "Sella grietas y filtraciones",
+    "Para concreto, metal y láminas",
+    "Fórmula flexible y resistente al clima",
+    "Fácil aplicación en spray"
+   ],
+   "imgs": [
+    "img/p/p-699-0.jpg"
+   ],
+   "thumb": "img/p/p-699-s.jpg",
+   "src": "71c8bccc7b9d",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-700",
+   "name": "Árbol de Navidad pino verde de 2,10 m",
+   "cat": "navidad",
+   "price": 87,
+   "desc": "Árbol de Navidad estilo pino de 2,10 m de altura, frondoso y con follaje verde intenso. Trae base metálica de patas. Ideal para salas amplias o para ser el protagonista de la decoración navideña.",
+   "feats": [
+    "Altura de 2,10 m",
+    "Estilo pino, frondoso",
+    "Follaje verde intenso",
+    "Base metálica de patas"
+   ],
+   "imgs": [
+    "img/p/p-700-0.jpg"
+   ],
+   "thumb": "img/p/p-700-s.jpg",
+   "src": "f08c5471ac01",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-701",
+   "name": "Árbol de Navidad nevado frondoso de 2,10 m",
+   "cat": "navidad",
+   "price": 83,
+   "desc": "Árbol de Navidad frondoso con puntas nevadas, de 2,10 m de altura. Trae base metálica de patas. Uno de los modelos más pedidos de la temporada.",
+   "feats": [
+    "Altura de 2,10 m",
+    "Frondoso, con puntas nevadas",
+    "Base metálica de patas",
+    "Decoración lista sin adornos extra"
+   ],
+   "imgs": [
+    "img/p/p-701-0.jpg"
+   ],
+   "thumb": "img/p/p-701-s.jpg",
+   "src": "da2e330de340",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-702",
+   "name": "Lazo navideño grande de terciopelo de 120 x 60 cm",
+   "cat": "navidad",
+   "price": 21,
+   "desc": "Lazo navideño grande de terciopelo de 120 x 60 cm, para puertas, árboles, paredes o vitrinas. Disponible en rojo Navidad, vinotinto y verde oscuro; elige el color al agregarlo al carrito.",
+   "feats": [
+    "Medida de 120 x 60 cm",
+    "Terciopelo de buena calidad",
+    "Rojo, vinotinto o verde oscuro, a elegir",
+    "Ideal para puertas y árboles grandes"
+   ],
+   "imgs": [
+    "img/p/p-702-0.jpg",
+    "img/p/p-702-1.jpg"
+   ],
+   "thumb": "img/p/p-702-s.jpg",
+   "src": "98982a4dee75",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Rojo",
+      "Vinotinto",
+      "Verde oscuro"
+     ],
+     "fotos": [
+      0,
+      1,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-703",
+   "name": "Carrito de helados de bloques para armar, 535 piezas",
+   "cat": "juguetes",
+   "price": 23,
+   "desc": "Set de bloques para armar un carrito de helados sobre ruedas, con 535 piezas. Viene lleno de helados, paletas y dulces, con diseño rosado. Un regalo ideal para Navidad.",
+   "feats": [
+    "535 piezas para armar",
+    "Incluye helados, paletas y dulces",
+    "Diseño rosado",
+    "Ideal para regalar en Navidad"
+   ],
+   "imgs": [
+    "img/p/p-703-0.jpg"
+   ],
+   "thumb": "img/p/p-703-s.jpg",
+   "src": "0f324c57f631",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-704",
+   "name": "Set de patines de 4 ruedas de unicornio con casco y protecciones",
+   "cat": "juguetes",
+   "price": 40,
+   "desc": "Combo de patines de 4 ruedas rosados escarchados con detalles arcoíris y estampado de unicornio, con freno delantero y triple ajuste (cordones, velcro y broche de seguridad). Incluye casco rosado con estrellas y ventilación, coderas, rodilleras y muñequeras acolchadas. El regalo ideal para que las niñas patinen con seguridad.",
+   "feats": [
+    "Patines de 4 ruedas con freno delantero",
+    "Triple ajuste: cordones, velcro y broche",
+    "Incluye casco, coderas, rodilleras y muñequeras",
+    "Color rosado con unicornio"
+   ],
+   "imgs": [
+    "img/p/p-704-0.jpg"
+   ],
+   "thumb": "img/p/p-704-s.jpg",
+   "src": "29a158393b5a",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-705",
+   "name": "Dron pelota acrobático 360° con control remoto",
+   "cat": "juguetes",
+   "price": 25,
+   "desc": "Dron con forma de pelota y estructura protectora que cuida las hélices y lo protege de choques. Hace giros acrobáticos de 360° y se maneja con control remoto. Tiene modo sin cabeza, despegue y aterrizaje con un botón, parada rápida y retorno con un botón. Ideal para regalar esta Navidad.",
+   "feats": [
+    "Giros acrobáticos de 360°",
+    "Estructura protectora anti choques",
+    "Despegue, aterrizaje y retorno con un botón",
+    "Incluye control remoto"
+   ],
+   "imgs": [
+    "img/p/p-705-0.jpg",
+    "img/p/p-705-1.jpg",
+    "img/p/p-705-2.jpg",
+    "img/p/p-705-3.jpg"
+   ],
+   "thumb": "img/p/p-705-s.jpg",
+   "src": "a403562b829e",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-706",
+   "name": "Set de 60 marcadores de doble punta con estuche",
+   "cat": "escolar",
+   "price": 9,
+   "desc": "Set de 60 marcadores de colores de doble punta: una punta gruesa de 6 mm y una fina de 1 mm. Vienen en un estuche negro con cierre. Ideales para dibujar, colorear, rotular y decorar.",
+   "feats": [
+    "60 colores",
+    "Doble punta: gruesa de 6 mm y fina de 1 mm",
+    "Estuche con cierre",
+    "Para dibujo, lettering y decoración"
+   ],
+   "imgs": [
+    "img/p/p-706-0.jpg",
+    "img/p/p-706-1.jpg",
+    "img/p/p-706-2.jpg"
+   ],
+   "thumb": "img/p/p-706-s.jpg",
+   "src": "1e647d8dd0fc",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-707",
+   "name": "Máquina para hacer 6 mini donas",
+   "cat": "cocina",
+   "price": 19,
+   "desc": "Máquina eléctrica para preparar 6 mini donas a la vez, en poco tiempo y en casa. Placas antiadherentes, color negro. Mide aproximadamente 23 x 23 x 25 cm y funciona a 110 V.",
+   "feats": [
+    "Hace 6 mini donas a la vez",
+    "Placas antiadherentes",
+    "Medidas aprox. 23 x 23 x 25 cm",
+    "Voltaje 110 V"
+   ],
+   "imgs": [
+    "img/p/p-707-0.jpg",
+    "img/p/p-707-1.jpg",
+    "img/p/p-707-2.jpg"
+   ],
+   "thumb": "img/p/p-707-s.jpg",
+   "src": "36096deb47b0",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-708",
+   "name": "Silla plegable de camping con bolso, negra",
+   "cat": "hogar",
+   "price": 21,
+   "desc": "Silla plegable súper ligera y compacta, con bolso para transportarla y bolsillo lateral para objetos pequeños. Tela resistente e impermeable y estructura plegable y estable. Mide 90 cm de alto total, asiento de 50 cm de ancho, 38 cm de profundidad y 52 cm de alto. Disponible solo en color negro.",
+   "feats": [
+    "Disponible solo en color negro",
+    "Alto total 90 cm, asiento de 50 x 38 cm",
+    "Incluye bolso de transporte",
+    "Tela resistente e impermeable",
+    "Para camping, paseos y eventos"
+   ],
+   "imgs": [
+    "img/p/p-708-0.jpg",
+    "img/p/p-708-1.jpg",
+    "img/p/p-708-2.jpg"
+   ],
+   "thumb": "img/p/p-708-s.jpg",
+   "src": "91d3c83b4110",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-709",
+   "name": "Hamaca de tela de colores",
+   "cat": "hogar",
+   "price": 13,
+   "desc": "Hamaca para descansar y relajarte en el patio, el jardín o la terraza. Elaborada en tela de algodón o lona resistente, soporta aproximadamente de 120 a 200 kg. Diseño a rayas de colores.",
+   "feats": [
+    "Soporta aprox. 120 a 200 kg",
+    "Tela de algodón o lona resistente",
+    "Diseño a rayas de colores",
+    "Para patio, jardín o terraza"
+   ],
+   "imgs": [
+    "img/p/p-709-0.jpg",
+    "img/p/p-709-1.jpg",
+    "img/p/p-709-2.jpg",
+    "img/p/p-709-3.jpg"
+   ],
+   "thumb": "img/p/p-709-s.jpg",
+   "src": "418c2be5da38",
+   "added": "2026-12-18T03:08:53.240966+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-682",
    "name": "Plato base navideño decorativo de 33 cm",
    "cat": "navidad",
@@ -16582,5 +16871,5 @@
    }
   }
  ],
- "updated": "2026-12-16T03:22:36.307521+00:00"
+ "updated": "2026-12-18T03:08:53.240966+00:00"
 }
