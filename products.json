@@ -1,6 +1,433 @@
 {
  "products": [
   {
+   "id": "P-710",
+   "name": "Muñeco navideño de patas largas de 72 cm",
+   "cat": "navidad",
+   "price": 23,
+   "desc": "Muñeco navideño grande de pie, de 72 cm de alto, con piernas largas, ropa a cuadros y detalles afelpados en tonos beige y café. Queda muy bien junto al árbol, en la sala o en la entrada de la casa. Hay tres modelos: reno, muñeco de nieve y Papá Noel; elige el modelo al agregarlo al carrito. El precio es por unidad.",
+   "feats": [
+    "Mide 72 cm de alto",
+    "Reno, muñeco de nieve o Papá Noel, a elegir",
+    "Tonos beige y café",
+    "Precio por unidad"
+   ],
+   "imgs": [
+    "img/p/p-710-0.jpg",
+    "img/p/p-710-1.jpg",
+    "img/p/p-710-2.jpg",
+    "img/p/p-710-3.jpg"
+   ],
+   "thumb": "img/p/p-710-s.jpg",
+   "src": "42c4463c416a",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Modelo",
+     "valores": [
+      "Reno",
+      "Muñeco de nieve",
+      "Papá Noel"
+     ],
+     "fotos": [
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-711",
+   "name": "Set de 74 esferas y adornos navideños",
+   "cat": "navidad",
+   "price": 49,
+   "desc": "Set de 74 piezas para decorar el árbol completo, con esferas de diferentes diseños, texturas y acabados, y adornos alargados. Las piezas son de 6, 8 y 15 cm y vienen en caja transparente. Disponible en rosado, rojo, dorado, champagne o rojo con verde y dorado; elige el color al agregarlo al carrito.",
+   "feats": [
+    "74 piezas de 6, 8 y 15 cm",
+    "5 colores a elegir",
+    "Acabados brillantes, mate y con relieve",
+    "Caja transparente para guardarlas"
+   ],
+   "imgs": [
+    "img/p/p-711-0.jpg",
+    "img/p/p-711-1.jpg",
+    "img/p/p-711-2.jpg",
+    "img/p/p-711-3.jpg",
+    "img/p/p-711-4.jpg"
+   ],
+   "thumb": "img/p/p-711-s.jpg",
+   "src": "0f25e70ac12e",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Rosado",
+      "Rojo",
+      "Dorado",
+      "Champagne",
+      "Rojo verde y dorado"
+     ],
+     "fotos": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-712",
+   "name": "Set de 72 esferas navideñas en tubo",
+   "cat": "navidad",
+   "price": 27,
+   "desc": "Paquete de 72 esferas navideñas de un solo color, de entre 6 y 8 cm, con acabados brillantes, mate y con escarcha. Vienen en tubo transparente y combinan muy bien con lazos de terciopelo. Disponible en rojo, dorado, plateado o verde; elige el color al agregarlo al carrito.",
+   "feats": [
+    "72 unidades",
+    "Tamaños de entre 6 y 8 cm",
+    "Rojo, dorado, plateado o verde, a elegir",
+    "Acabado brillante, mate y con escarcha"
+   ],
+   "imgs": [
+    "img/p/p-712-0.jpg",
+    "img/p/p-712-1.jpg",
+    "img/p/p-712-2.jpg",
+    "img/p/p-712-3.jpg"
+   ],
+   "thumb": "img/p/p-712-s.jpg",
+   "src": "ca2c2b9c4a7f",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Rojo",
+      "Dorado",
+      "Plateado",
+      "Verde"
+     ],
+     "fotos": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-713",
+   "name": "Set decorativo navideño mixto de 34 piezas",
+   "cat": "navidad",
+   "price": 41,
+   "desc": "Set de 34 adornos variados para el árbol: esferas y figuras colgantes con distintos diseños, texturas y acabados, ordenados en caja con divisiones. Con un solo set logras una decoración original y elegante. Hay cinco combinaciones de color; elige la tuya al agregarlo al carrito.",
+   "feats": [
+    "34 piezas entre esferas y figuras",
+    "5 combinaciones de color a elegir",
+    "Vienen en caja con divisiones"
+   ],
+   "imgs": [
+    "img/p/p-713-0.jpg",
+    "img/p/p-713-1.jpg",
+    "img/p/p-713-2.jpg",
+    "img/p/p-713-3.jpg",
+    "img/p/p-713-4.jpg"
+   ],
+   "thumb": "img/p/p-713-s.jpg",
+   "src": "6a5643dd19f2",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Turquesa y café",
+      "Champagne y plateado",
+      "Rosado y vino",
+      "Dorado y verde menta",
+      "Rojo y verde"
+     ],
+     "fotos": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-714",
+   "name": "Set de 4 adornos navideños plateados de 10 cm",
+   "cat": "navidad",
+   "price": 14,
+   "desc": "Set de 4 adornos navideños de 10 cm en plateado brillante con acabado geométrico, en diferentes formas. Sirven para el árbol, guirnaldas, coronas, puertas y arreglos especiales. Vienen en caja transparente.",
+   "feats": [
+    "4 piezas de 10 cm",
+    "Color plateado brillante",
+    "Acabado geométrico con relieve",
+    "Caja transparente"
+   ],
+   "imgs": [
+    "img/p/p-714-0.jpg"
+   ],
+   "thumb": "img/p/p-714-s.jpg",
+   "src": "d869fbf7bc91",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-715",
+   "name": "Árbol decorativo de ramas con luces LED de estrellas",
+   "cat": "navidad",
+   "price": 23,
+   "desc": "Árbol decorativo de ramas con luces LED multicolor en forma de estrella, de estilo moderno y minimalista. Las ramas son flexibles para moldearlas a tu gusto y la base es metálica y estable. Es fácil de armar y conectar, ideal para la sala, el cuarto o un negocio.",
+   "feats": [
+    "Luces LED multicolor en forma de estrella",
+    "Ramas flexibles",
+    "Base metálica estable",
+    "Fácil de armar, se conecta a la corriente"
+   ],
+   "imgs": [
+    "img/p/p-715-0.jpg"
+   ],
+   "thumb": "img/p/p-715-s.jpg",
+   "src": "ca0c32380cff",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-716",
+   "name": "Alas de hada con movimiento, luces LED y música",
+   "cat": "juguetes",
+   "price": 21,
+   "desc": "Alas de hada en forma de mariposa que aletean solas con movimiento eléctrico, con luces LED y música. Tienen tiras ajustables, fáciles de poner. Un lindo regalo de Navidad para niñas desde 3 años. Funcionan con pilas (no incluidas).",
+   "feats": [
+    "Movimiento eléctrico de aleteo",
+    "Luces LED y música",
+    "Tiras ajustables",
+    "Desde 3 años",
+    "Pilas no incluidas"
+   ],
+   "imgs": [
+    "img/p/p-716-0.jpg"
+   ],
+   "thumb": "img/p/p-716-s.jpg",
+   "src": "23ad8d759624",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-717",
+   "name": "Muñequita con escenario de juego",
+   "cat": "juguetes",
+   "price": 4,
+   "desc": "Muñequita con su propio escenario y accesorios para jugar y coleccionar, para niñas desde 3 años. Hay cuatro modelos: parque con resbaladera, carrito de dulces, bicicleta con casco y columpio con perrito y globos. Elige el modelo al agregarla al carrito. El precio es por unidad.",
+   "feats": [
+    "4 modelos a elegir",
+    "Incluye muñeca y accesorios",
+    "Desde 3 años",
+    "Precio por unidad"
+   ],
+   "imgs": [
+    "img/p/p-717-0.jpg",
+    "img/p/p-717-1.jpg",
+    "img/p/p-717-2.jpg",
+    "img/p/p-717-3.jpg"
+   ],
+   "thumb": "img/p/p-717-s.jpg",
+   "src": "e14b691fffbb",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Modelo",
+     "valores": [
+      "Parque con resbaladera",
+      "Carrito de dulces",
+      "Bicicleta con casco",
+      "Columpio con perrito"
+     ],
+     "fotos": [
+      3,
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-718",
+   "name": "Carrito de compras elefantito con frutas",
+   "cat": "juguetes",
+   "price": 16,
+   "desc": "Carrito de compras de juguete con forma de elefantito, para que los pequeños jueguen a hacer el mercado. Trae canasta con frutas de juguete, manija para empujarlo y ruedas grandes que giran con facilidad.",
+   "feats": [
+    "Canasta con frutas incluidas",
+    "Manija para empujar",
+    "Ruedas grandes",
+    "Diseño de elefantito"
+   ],
+   "imgs": [
+    "img/p/p-718-0.jpg"
+   ],
+   "thumb": "img/p/p-718-s.jpg",
+   "src": "08fc2207b4ab",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-719",
+   "name": "Pistola de burbujas dinosaurio",
+   "cat": "juguetes",
+   "price": 10,
+   "desc": "Pistola con forma de dinosaurio que lanza muchas burbujas a la vez con solo apretar el gatillo. Incluye frasco de líquido para burbujas. Disponible en verde, rojo o azul; elige el color al agregarla al carrito.",
+   "feats": [
+    "Verde, rojo o azul, a elegir",
+    "Incluye frasco de líquido para burbujas",
+    "Fácil de usar, con gatillo"
+   ],
+   "imgs": [
+    "img/p/p-719-0.jpg",
+    "img/p/p-719-1.jpg",
+    "img/p/p-719-2.jpg"
+   ],
+   "thumb": "img/p/p-719-s.jpg",
+   "src": "c280ba3c3c6f",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Verde",
+      "Rojo",
+      "Azul"
+     ],
+     "fotos": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-720",
+   "name": "Aro de luz LED de 35 cm con trípode",
+   "cat": "tecno",
+   "price": 18,
+   "desc": "Aro de luz LED de unos 35 cm de diámetro con trípode ajustable y soporte para celular, ideal para videos, selfies y maquillaje. Tiene 4 modos de luz: fría, neutra, cálida y RGB multicolor. El control en el cable permite cambiar el brillo y los colores.",
+   "feats": [
+    "Aro de 35 cm de diámetro aprox.",
+    "Luz fría, neutra, cálida y RGB",
+    "Trípode ajustable y soporte para celular",
+    "Control de brillo y color en el cable"
+   ],
+   "imgs": [
+    "img/p/p-720-0.jpg",
+    "img/p/p-720-1.jpg"
+   ],
+   "thumb": "img/p/p-720-s.jpg",
+   "src": "62dc6f5a75ef",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-721",
+   "name": "Pesa rusa de 4 kg",
+   "cat": "deporte",
+   "price": 15,
+   "desc": "Pesa rusa de 4 kg con agarre ergonómico, cómodo y seguro, para entrenar todo el cuerpo en casa o en el gimnasio. Ayuda a fortalecer piernas, brazos, abdomen y espalda. Mide 22 cm de alto por 15 cm de ancho. Color según disponibilidad.",
+   "feats": [
+    "Peso de 4 kg",
+    "Mide 22 x 15 cm",
+    "Agarre ergonómico",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-721-0.jpg",
+    "img/p/p-721-1.jpg",
+    "img/p/p-721-2.jpg"
+   ],
+   "thumb": "img/p/p-721-s.jpg",
+   "src": "6bbf3339db5a",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-722",
+   "name": "Tobillera de compresión ajustable",
+   "cat": "deporte",
+   "price": 3,
+   "desc": "Tobillera elástica con correas ajustables que da soporte firme al tobillo sin perder movilidad. Su tejido es suave y transpirable, cómodo para usar durante el día. Sirve para deporte, trabajo o uso diario. Color negro con verde, como en la foto.",
+   "feats": [
+    "Correas ajustables",
+    "Tejido transpirable y suave",
+    "Color negro con verde",
+    "Para deporte y uso diario"
+   ],
+   "imgs": [
+    "img/p/p-722-0.jpg",
+    "img/p/p-722-1.jpg"
+   ],
+   "thumb": "img/p/p-722-s.jpg",
+   "src": "e0b4b7fb32c4",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-723",
+   "name": "Lonchera eléctrica con doble compartimiento",
+   "cat": "cocina",
+   "price": 9,
+   "desc": "Lonchera eléctrica que calienta la comida donde haya un tomacorriente, ideal para el trabajo o los estudios. Tiene doble compartimiento, para sopa y arroz, y tapa hermética. Incluye cable de poder, tapa y cuchara. Color según disponibilidad.",
+   "feats": [
+    "Función para calentar alimentos",
+    "Doble compartimiento",
+    "Tapa hermética",
+    "Incluye cable de poder y cuchara",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-723-0.jpg",
+    "img/p/p-723-1.jpg",
+    "img/p/p-723-2.jpg"
+   ],
+   "thumb": "img/p/p-723-s.jpg",
+   "src": "ab2950eab106",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-724",
+   "name": "Set de 6 copas de vidrio para postre con borde dorado",
+   "cat": "cocina",
+   "price": 18,
+   "desc": "Set de 6 copas de vidrio transparente labrado con delicado borde dorado y un detalle de lazo en la base. Sirven para helados, gelatinas, mousse, ensalada de frutas, tiramisú o cócteles en la cena navideña. Vienen en caja con asa, listas para regalar.",
+   "feats": [
+    "6 copas de vidrio",
+    "Borde dorado y lazo en la base",
+    "Para postres, helados y cócteles",
+    "Caja con asa para regalar"
+   ],
+   "imgs": [
+    "img/p/p-724-0.jpg"
+   ],
+   "thumb": "img/p/p-724-s.jpg",
+   "src": "8fc0a1cf640c",
+   "added": "2026-12-21T03:07:46.084198+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-697",
    "name": "Forro impermeable para moto, talla XL",
    "cat": "herramientas",
@@ -16871,5 +17298,5 @@
    }
   }
  ],
- "updated": "2026-12-18T03:08:53.240966+00:00"
+ "updated": "2026-12-21T03:07:46.084198+00:00"
 }
