@@ -1,6 +1,353 @@
 {
  "products": [
   {
+   "id": "P-725",
+   "name": "Paraguas automático plegable de 12 varillas",
+   "cat": "otros",
+   "price": 10,
+   "desc": "Paraguas plegable automático que se abre y se cierra con un solo botón. Tiene 12 varillas reforzadas que le dan más firmeza en días de viento, tela repelente al agua de secado rápido y mango ergonómico con correa de mano. Es compacto y cabe en la cartera, la mochila o la guantera del carro. Color según disponibilidad.",
+   "feats": [
+    "Apertura y cierre automático con un botón",
+    "12 varillas reforzadas",
+    "Tela repelente al agua de secado rápido",
+    "Plegable, cabe en la cartera o la guantera",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-725-0.jpg",
+    "img/p/p-725-1.jpg"
+   ],
+   "thumb": "img/p/p-725-s.jpg",
+   "src": "46364e511f3f",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-726",
+   "name": "Sanduchera y waflera de caritas, 800 W",
+   "cat": "cocina",
+   "price": 20,
+   "desc": "Sanduchera eléctrica que marca los sánduches y waffles con una carita sonriente y un osito. Tiene placas con recubrimiento antiadherente y 800 W de potencia para calentar rápido. Es fácil de limpiar y práctica para desayunos y loncheras. Color negro.",
+   "feats": [
+    "Figuras de carita y osito",
+    "Placas antiadherentes",
+    "Potencia de 800 W",
+    "Fácil de limpiar"
+   ],
+   "imgs": [
+    "img/p/p-726-0.jpg",
+    "img/p/p-726-1.jpg"
+   ],
+   "thumb": "img/p/p-726-s.jpg",
+   "src": "5bc22cbe8478",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-727",
+   "name": "Hervidor eléctrico de acero de 2 litros",
+   "cat": "cocina",
+   "price": 10,
+   "desc": "Hervidor eléctrico de acero inoxidable con capacidad de 2 litros, unas 8 tazas. Su base gira 360° para servir desde cualquier lado y tiene luz de encendido. Ideal para café, té e infusiones en la casa, la oficina o un negocio.",
+   "feats": [
+    "Capacidad de 2 litros (8 tazas)",
+    "Acero inoxidable",
+    "Base giratoria 360°",
+    "Luz de encendido"
+   ],
+   "imgs": [
+    "img/p/p-727-0.jpg",
+    "img/p/p-727-1.jpg",
+    "img/p/p-727-2.jpg"
+   ],
+   "thumb": "img/p/p-727-s.jpg",
+   "src": "f04b866d9f68",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-728",
+   "name": "Control de videojuegos inalámbrico extensible para celular",
+   "cat": "tecno",
+   "price": 17,
+   "desc": "Control de juegos inalámbrico que se abre para sujetar el celular en el centro y convertirlo en una consola portátil. Se extiende de 13,5 a 17,3 cm, se conecta por Bluetooth y es compatible con Android e iOS. Tiene batería recargable de larga duración y diseño ergonómico, en color azul y rojo.",
+   "feats": [
+    "Conexión Bluetooth inalámbrica",
+    "Compatible con Android e iOS",
+    "Se extiende de 13,5 a 17,3 cm",
+    "Batería recargable"
+   ],
+   "imgs": [
+    "img/p/p-728-0.jpg",
+    "img/p/p-728-1.jpg"
+   ],
+   "thumb": "img/p/p-728-s.jpg",
+   "src": "b5720a67fb05",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-729",
+   "name": "Tapete mágico para dibujar con agua, 40 x 30 cm",
+   "cat": "juguetes",
+   "price": 5,
+   "desc": "Tapete para que los niños dibujen solo con agua, sin pintura ni tinta y sin ensuciar. Lo dibujado desaparece al secarse, así que se usa una y otra vez. Mide 40 x 30 cm y viene con plumones que se llenan de agua. Diseño según disponibilidad.",
+   "feats": [
+    "Se dibuja solo con agua",
+    "Reutilizable, no mancha",
+    "Mide 40 x 30 cm",
+    "Incluye plumones de agua",
+    "Diseño según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-729-0.jpg",
+    "img/p/p-729-1.jpg"
+   ],
+   "thumb": "img/p/p-729-s.jpg",
+   "src": "6eecb86b7701",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-730",
+   "name": "Cactus bailarín musical recargable",
+   "cat": "juguetes",
+   "price": 8,
+   "desc": "Cactus de peluche que baila, canta y repite lo que dices, con luces de colores que brillan al ritmo de la música. Es recargable con cable tipo C. Viene con sombrero y bufanda; el diseño es según disponibilidad.",
+   "feats": [
+    "Baila, canta y repite tu voz",
+    "Luces de colores",
+    "Recargable tipo C",
+    "Con sombrero y bufanda",
+    "Diseño según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-730-0.jpg",
+    "img/p/p-730-1.jpg",
+    "img/p/p-730-2.jpg",
+    "img/p/p-730-3.jpg"
+   ],
+   "thumb": "img/p/p-730-s.jpg",
+   "src": "e32cd6677579",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-731",
+   "name": "Asiento entrenador acolchado para inodoro",
+   "cat": "bebes",
+   "price": 8,
+   "desc": "Asiento reductor para que los niños aprendan a usar el inodoro con comodidad. Es suave, acolchado y con diseños coloridos, se adapta fácil a cualquier inodoro y se limpia sin complicaciones. Diseño según disponibilidad.",
+   "feats": [
+    "Suave y acolchado",
+    "Se adapta a cualquier inodoro",
+    "Fácil de limpiar",
+    "Diseño según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-731-0.jpg",
+    "img/p/p-731-1.jpg",
+    "img/p/p-731-2.jpg",
+    "img/p/p-731-3.jpg"
+   ],
+   "thumb": "img/p/p-731-s.jpg",
+   "src": "94323dbdd19d",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-732",
+   "name": "Pistola de agua eléctrica recargable con luz",
+   "cat": "juguetes",
+   "price": 15,
+   "desc": "Pistola de agua eléctrica de disparo automático, con luz brillante al lanzar el agua y mira para apuntar. Tiene tanque de 350 ml y es recargable por USB: incluye batería recargable, cable cargador y destornillador. Para mayores de 8 años. Disponible en azul, verde y negro: elige el color al agregarlo al carrito.",
+   "feats": [
+    "Disparo automático con luz",
+    "Tanque de 350 ml",
+    "Incluye batería, cable USB y destornillador",
+    "Azul, verde o negro, a elegir"
+   ],
+   "imgs": [
+    "img/p/p-732-0.jpg",
+    "img/p/p-732-1.jpg",
+    "img/p/p-732-2.jpg",
+    "img/p/p-732-3.jpg"
+   ],
+   "thumb": "img/p/p-732-s.jpg",
+   "src": "078cfcefb752",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente",
+   "opciones": [
+    {
+     "nombre": "Color",
+     "valores": [
+      "Azul",
+      "Verde",
+      "Negro"
+     ],
+     "fotos": [
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P-733",
+   "name": "Cámara endoscópica para celular con cable de 3,5 m",
+   "cat": "herramientas",
+   "price": 12,
+   "desc": "Cámara de inspección con cable flexible de 3,5 metros y luces LED ajustables para ver en rincones oscuros. Se conecta al celular Android y sirve para revisar tuberías, motores, el carro y espacios estrechos o difíciles de alcanzar. Incluye gancho, imán y espejo.",
+   "feats": [
+    "Cable flexible de 3,5 m",
+    "Luces LED ajustables",
+    "Para celular Android",
+    "Incluye gancho, imán y espejo"
+   ],
+   "imgs": [
+    "img/p/p-733-0.jpg",
+    "img/p/p-733-1.jpg"
+   ],
+   "thumb": "img/p/p-733-s.jpg",
+   "src": "63c5c80c9995",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-734",
+   "name": "Depiladora facial eléctrica tipo labial",
+   "cat": "belleza",
+   "price": 5,
+   "desc": "Depiladora facial eléctrica portátil para quitar el vello de forma rápida e indolora. Tiene forma de labial, con tapa y luz, así que es fácil de llevar en la cartera y usar con discreción. Se carga con el cable USB incluido.",
+   "feats": [
+    "Rápida e indolora",
+    "Diseño tipo labial con tapa",
+    "Con luz",
+    "Incluye cable USB"
+   ],
+   "imgs": [
+    "img/p/p-734-0.jpg",
+    "img/p/p-734-1.jpg",
+    "img/p/p-734-2.jpg"
+   ],
+   "thumb": "img/p/p-734-s.jpg",
+   "src": "7724016a451f",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-735",
+   "name": "Tomatodo de 2 litros con tapa hermética",
+   "cat": "deporte",
+   "price": 5,
+   "desc": "Tomatodo plástico de 2 litros con tapa de cierre hermético, boquilla tipo pico y asa para llevarlo. Ideal para el deporte, el gimnasio y el uso diario. Colores translúcidos, color según disponibilidad.",
+   "feats": [
+    "Capacidad de 2 litros",
+    "Tapa hermética",
+    "Boquilla tipo pico",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-735-0.jpg"
+   ],
+   "thumb": "img/p/p-735-s.jpg",
+   "src": "477749f832db",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-736",
+   "name": "Organizador de maquillaje con espejo de gatito, 30 x 30 cm",
+   "cat": "belleza",
+   "price": 9,
+   "desc": "Organizador blanco para el tocador con espejo redondo de orejitas de gato que se inclina a tu gusto. Tiene un compartimento superior amplio para maquillaje y accesorios y un cajón con carita de gatito. Mide 30 cm de ancho, 19 cm de fondo y 30 cm de alto.",
+   "feats": [
+    "Espejo inclinable con orejitas",
+    "Compartimento superior y cajón",
+    "Mide 30 x 19 x 30 cm",
+    "Color blanco"
+   ],
+   "imgs": [
+    "img/p/p-736-0.jpg",
+    "img/p/p-736-1.jpg",
+    "img/p/p-736-2.jpg",
+    "img/p/p-736-3.jpg"
+   ],
+   "thumb": "img/p/p-736-s.jpg",
+   "src": "af7110fa0629",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-737",
+   "name": "Tapete sensorial inflable de agua para bebé, 69 x 51 cm",
+   "cat": "bebes",
+   "price": 6,
+   "desc": "Tapete inflable que se llena de agua para que el bebé juegue boca abajo, toque y vea moverse los animalitos marinos flotantes de goma EVA. Ayuda a fortalecer los músculos para el gateo. Mide 69 x 51 x 8 cm y tiene boquillas separadas para aire y para agua.",
+   "feats": [
+    "Animalitos flotantes de goma EVA",
+    "Ayuda a fortalecer para el gateo",
+    "Mide 69 x 51 x 8 cm",
+    "Boquillas para aire y para agua"
+   ],
+   "imgs": [
+    "img/p/p-737-0.jpg",
+    "img/p/p-737-1.jpg",
+    "img/p/p-737-2.jpg",
+    "img/p/p-737-3.jpg"
+   ],
+   "thumb": "img/p/p-737-s.jpg",
+   "src": "5dc465fe28d2",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-738",
+   "name": "Libro de estudio interactivo bilingüe con marcador",
+   "cat": "juguetes",
+   "price": 10,
+   "desc": "Libro educativo con música y sonidos para aprender letras, números, sumas y más jugando. Trae 10 hojas interactivas, botones en inglés y español, control de volumen, luz, preguntas y altavoz integrado. Incluye marcador con borrador para escribir y borrar, y puntero plástico. Funciona con 3 pilas AA.",
+   "feats": [
+    "10 hojas interactivas",
+    "Inglés y español con sonidos",
+    "Marcador borrable y puntero",
+    "Funciona con 3 pilas AA"
+   ],
+   "imgs": [
+    "img/p/p-738-0.jpg",
+    "img/p/p-738-1.jpg",
+    "img/p/p-738-2.jpg",
+    "img/p/p-738-3.jpg"
+   ],
+   "thumb": "img/p/p-738-s.jpg",
+   "src": "c3e04753290a",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-739",
+   "name": "Frutero de vidrio tallado con base de madera, 25 cm",
+   "cat": "hogar",
+   "price": 10,
+   "desc": "Frutero de vidrio transparente tallado con patrón de rombos y base redonda con acabado de madera. Mide 25 cm de diámetro y 9,5 cm de alto. Sirve para frutas, dulces, postres o nueces, o como adorno en la sala o el comedor, y luce muy bien en la cena navideña.",
+   "feats": [
+    "Vidrio tallado transparente",
+    "Base con acabado de madera",
+    "25 cm de diámetro y 9,5 cm de alto",
+    "Para frutas, dulces o decoración"
+   ],
+   "imgs": [
+    "img/p/p-739-0.jpg",
+    "img/p/p-739-1.jpg",
+    "img/p/p-739-2.jpg"
+   ],
+   "thumb": "img/p/p-739-s.jpg",
+   "src": "282fdd027685",
+   "added": "2026-12-23T03:18:27.251528+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-710",
    "name": "Muñeco navideño de patas largas de 72 cm",
    "cat": "navidad",
@@ -17298,5 +17645,5 @@
    }
   }
  ],
- "updated": "2026-12-21T03:07:46.084198+00:00"
+ "updated": "2026-12-23T03:18:27.251528+00:00"
 }
