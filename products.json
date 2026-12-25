@@ -1,6 +1,316 @@
 {
  "products": [
   {
+   "id": "P-740",
+   "name": "Set de 6 esferas navideñas brillantes de 10 cm",
+   "cat": "navidad",
+   "price": 4,
+   "desc": "Set de 6 esferas navideñas grandes de 10 cm de diámetro con acabado brillante tipo espejo que refleja la luz. Traen gancho para colgarlas y llenan de color tu árbol al instante. Colores surtidos, según disponibilidad.",
+   "feats": [
+    "6 esferas de 10 cm de diámetro",
+    "Acabado brillante espejado",
+    "Con gancho para colgar",
+    "Colores surtidos, según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-740-0.jpg",
+    "img/p/p-740-1.jpg",
+    "img/p/p-740-2.jpg"
+   ],
+   "thumb": "img/p/p-740-s.jpg",
+   "src": "149058974fee",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-741",
+   "name": "Calentador eléctrico de ducha con pantalla digital",
+   "cat": "hogar",
+   "price": 22,
+   "desc": "Calentador eléctrico compacto que calienta el agua al instante para tu ducha. Tiene pantalla digital que muestra la temperatura y se instala en la pared. Incluye ducha de mano, soporte y mangueras. Color blanco.",
+   "feats": [
+    "Calentamiento instantáneo",
+    "Pantalla digital de temperatura",
+    "Incluye ducha de mano y mangueras",
+    "Compacto, para baños del hogar"
+   ],
+   "imgs": [
+    "img/p/p-741-0.jpg",
+    "img/p/p-741-1.jpg"
+   ],
+   "thumb": "img/p/p-741-s.jpg",
+   "src": "81e691ce3781",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-742",
+   "name": "Freidora de aire de 4 L con recipiente de vidrio",
+   "cat": "cocina",
+   "price": 75,
+   "desc": "Freidora de aire de 4 litros y 1500 W con panel táctil digital y circulación de aire de 360° para cocinar con poco o nada de aceite. Su recipiente de vidrio transparente deja ver la cocción, y con la base desmontable y la tapa hermética puedes freír, servir y guardar la comida en el mismo recipiente. Incluye rejilla y se desarma fácil para limpiarla.",
+   "feats": [
+    "Capacidad: 4 L",
+    "Potencia: 1500 W",
+    "Panel táctil digital",
+    "Recipiente de vidrio con tapa hermética",
+    "Fácil de desarmar y limpiar"
+   ],
+   "imgs": [
+    "img/p/p-742-0.jpg",
+    "img/p/p-742-1.jpg",
+    "img/p/p-742-2.jpg"
+   ],
+   "thumb": "img/p/p-742-s.jpg",
+   "src": "68036f74ba57",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-743",
+   "name": "Moledora de carne eléctrica RAF de 800 W",
+   "cat": "cocina",
+   "price": 50,
+   "desc": "Moledora de carne eléctrica de 800 W con cuchillas de acero inoxidable para moler rápido y parejo. Trae 3 discos de diferente grosor y accesorios para hacer embutidos y salchichas. Mide 31 cm de alto, 28 cm de largo y 13 cm de ancho, y sus piezas se desmontan para lavarlas fácil. Color negro con plateado.",
+   "feats": [
+    "Potencia: 800 W",
+    "3 discos de molido",
+    "Accesorios para embutidos",
+    "31 x 28 x 13 cm",
+    "Piezas desmontables"
+   ],
+   "imgs": [
+    "img/p/p-743-0.jpg",
+    "img/p/p-743-1.jpg"
+   ],
+   "thumb": "img/p/p-743-s.jpg",
+   "src": "8b0c20db1fde",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-744",
+   "name": "Olla arrocera multifunción RAF de 5 L, acero",
+   "cat": "cocina",
+   "price": 53,
+   "desc": "Olla arrocera de 5 litros con panel digital programable y función para mantener la comida caliente. Además de arroz, cocina sopas, guisos, al vapor y más. Tiene interior antiadherente y mide 28 cm de alto por 24 cm de ancho. Incluye bandeja para vapor, cucharón y vaso medidor.",
+   "feats": [
+    "Capacidad: 5 L",
+    "Panel digital programable",
+    "Mantiene caliente",
+    "Interior antiadherente",
+    "Incluye vaporera, cucharón y vaso medidor"
+   ],
+   "imgs": [
+    "img/p/p-744-0.jpg",
+    "img/p/p-744-1.jpg",
+    "img/p/p-744-2.jpg"
+   ],
+   "thumb": "img/p/p-744-s.jpg",
+   "src": "18d07931e774",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-745",
+   "name": "Smartwatch AS20 con 7 correas de colores",
+   "cat": "tecno",
+   "price": 13,
+   "desc": "Reloj inteligente de pantalla cuadrada que monitorea tu actividad física, frecuencia cardíaca, oxígeno en la sangre y sueño, con varios modos deportivos. Viene con 7 correas de colores distintos para cambiar según tu ropa y cargador magnético. Un regalo muy completo.",
+   "feats": [
+    "Incluye 7 correas de colores",
+    "Frecuencia cardíaca y oxígeno",
+    "Modos deportivos y monitoreo de sueño",
+    "Cargador magnético incluido"
+   ],
+   "imgs": [
+    "img/p/p-745-0.jpg",
+    "img/p/p-745-1.jpg",
+    "img/p/p-745-2.jpg"
+   ],
+   "thumb": "img/p/p-745-s.jpg",
+   "src": "e2aa3f766f09",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-746",
+   "name": "Cocinita infantil de 75 cm con 68 accesorios",
+   "cat": "juguetes",
+   "price": 27,
+   "desc": "Cocinita de juguete de 75 cm de alto, 46,5 cm de ancho y 17,3 cm de fondo, ideal para jugar de pie. Incluye 68 accesorios como ollas, sartenes, utensilios y alimentos, con horno, lavaplatos y repisas. Diseño colorido que estimula la imaginación. Color según disponibilidad (rosado o azul).",
+   "feats": [
+    "Incluye 68 accesorios",
+    "Mide 75 x 46,5 x 17,3 cm",
+    "Con horno, lavaplatos y repisas",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-746-0.jpg",
+    "img/p/p-746-1.jpg",
+    "img/p/p-746-2.jpg"
+   ],
+   "thumb": "img/p/p-746-s.jpg",
+   "src": "c5c6f6d2afda",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-747",
+   "name": "Carro tanque acrobático a control remoto con hidrogel",
+   "cat": "juguetes",
+   "price": 30,
+   "desc": "Carro tipo tanque militar a control remoto que hace giros y acrobacias de 360°. Tiene sistema para lanzar bolitas de hidrogel y luces en las ruedas. Ideal para juegos y aventuras dentro y fuera de casa. Recomendado para niños mayores de 6 años.",
+   "feats": [
+    "Giros y acrobacias de 360°",
+    "Lanza bolitas de hidrogel",
+    "Control remoto",
+    "Para mayores de 6 años"
+   ],
+   "imgs": [
+    "img/p/p-747-0.jpg",
+    "img/p/p-747-1.jpg",
+    "img/p/p-747-2.jpg",
+    "img/p/p-747-3.jpg"
+   ],
+   "thumb": "img/p/p-747-s.jpg",
+   "src": "4df224caf792",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-748",
+   "name": "Soporte para botellón de agua con llave",
+   "cat": "cocina",
+   "price": 8,
+   "desc": "Soporte resistente para botellón de agua con llave de flujo rápido, para servir agua sin levantar el botellón. Ocupa poco espacio en la cocina o el mesón y es fácil de armar e higiénico. Compatible con botellones de 10, 15 y 20 litros. Color según disponibilidad.",
+   "feats": [
+    "Con llave de flujo rápido",
+    "Para botellones de 10, 15 y 20 L",
+    "Fácil de armar",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-748-0.jpg"
+   ],
+   "thumb": "img/p/p-748-s.jpg",
+   "src": "7b4a7db4c831",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-749",
+   "name": "Organizador de 4 niveles con ruedas y huellitas",
+   "cat": "hogar",
+   "price": 21,
+   "desc": "Organizador de 4 bandejas abiertas para libros, cuadernos, juguetes o artículos de uso diario. Tiene ruedas giratorias para moverlo junto al escritorio o a cualquier rincón, y detalles laterales con forma de huellitas y ganchos para colgar bolsas pequeñas. Color blanco con gris.",
+   "feats": [
+    "4 niveles abiertos",
+    "Ruedas giratorias",
+    "Ganchos laterales",
+    "Para cuarto, estudio o baño"
+   ],
+   "imgs": [
+    "img/p/p-749-0.jpg",
+    "img/p/p-749-1.jpg",
+    "img/p/p-749-2.jpg"
+   ],
+   "thumb": "img/p/p-749-s.jpg",
+   "src": "d8851f84de33",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-750",
+   "name": "Estante organizador de pared con puerta transparente",
+   "cat": "hogar",
+   "price": 13,
+   "desc": "Organizador multiusos de pared con puerta transparente, ideal para maquillaje, brochas, artículos de baño o útiles. Se fija a la pared con las pegatinas que incluye, sin hacer huecos. Color según disponibilidad.",
+   "feats": [
+    "Puerta transparente con manija",
+    "Se pega a la pared sin dañarla",
+    "Incluye pegatinas",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-750-0.jpg",
+    "img/p/p-750-1.jpg",
+    "img/p/p-750-2.jpg",
+    "img/p/p-750-3.jpg"
+   ],
+   "thumb": "img/p/p-750-s.jpg",
+   "src": "dde022f1a40b",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-751",
+   "name": "Set de 6 salpimenteros de vidrio con tapa dorada",
+   "cat": "cocina",
+   "price": 13,
+   "desc": "Set de 6 frascos de vidrio con tapa dorada y diseño marmolado, para sal, pimienta, azúcar o especias. Mantienen todo bien guardado y fresco y dejan tu cocina ordenada y elegante. Diseño en blanco y negro con dorado.",
+   "feats": [
+    "6 piezas",
+    "Vidrio con tapa dorada",
+    "Diseño marmolado blanco y negro",
+    "Para sal, especias y azúcar"
+   ],
+   "imgs": [
+    "img/p/p-751-0.jpg",
+    "img/p/p-751-1.jpg",
+    "img/p/p-751-2.jpg"
+   ],
+   "thumb": "img/p/p-751-s.jpg",
+   "src": "69c42fca8fbf",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-752",
+   "name": "Aro de luz LED de 45 cm con trípode y 3 soportes",
+   "cat": "tecno",
+   "price": 27,
+   "desc": "Aro de luz LED de 45 cm de diámetro con 3 soportes para celular, para grabar desde varios ángulos. Tiene 4 modos de luz (cálida, fría, neutra y parpadeante) y brillo regulable con control remoto inalámbrico. Incluye trípode resistente, listo para fotos, videos y transmisiones.",
+   "feats": [
+    "Aro de 45 cm de diámetro",
+    "3 soportes para celular",
+    "4 modos de luz",
+    "Control remoto inalámbrico",
+    "Incluye trípode"
+   ],
+   "imgs": [
+    "img/p/p-752-0.jpg",
+    "img/p/p-752-1.jpg"
+   ],
+   "thumb": "img/p/p-752-s.jpg",
+   "src": "da1b34245fa8",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
+   "id": "P-753",
+   "name": "Pulidor de uñas eléctrico profesional con pedal",
+   "cat": "cuidado",
+   "price": 18,
+   "desc": "Pulidor eléctrico de uñas para un acabado profesional desde casa. Incluye lápiz pulidor, pedal, soporte y juego de brocas y lijas para limar, pulir y dar brillo. Práctico y fácil de usar. Color según disponibilidad (negro o rosado).",
+   "feats": [
+    "Incluye pedal y soporte",
+    "Juego de brocas y lijas",
+    "Lima, pule y da brillo",
+    "Color según disponibilidad"
+   ],
+   "imgs": [
+    "img/p/p-753-0.jpg",
+    "img/p/p-753-1.jpg",
+    "img/p/p-753-2.jpg",
+    "img/p/p-753-3.jpg"
+   ],
+   "thumb": "img/p/p-753-s.jpg",
+   "src": "93b2db9e78a1",
+   "added": "2026-12-25T03:15:29.424666+00:00",
+   "status": "pendiente"
+  },
+  {
    "id": "P-725",
    "name": "Paraguas automático plegable de 12 varillas",
    "cat": "otros",
@@ -17645,5 +17955,5 @@
    }
   }
  ],
- "updated": "2026-12-23T03:18:27.251528+00:00"
+ "updated": "2026-12-25T03:15:29.424666+00:00"
 }
